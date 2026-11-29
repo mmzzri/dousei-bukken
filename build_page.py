@@ -55,8 +55,13 @@ TEMPLATE = r"""<!DOCTYPE html>
   .expiry{font-size:12px;color:var(--sub)}
   .expiry.soon{color:var(--ask);font-weight:700}
   .expiry.urgent{color:var(--danger);font-weight:700}
-  .starbtn{margin-left:auto;flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:22px;line-height:1;color:#CBC2B2;cursor:pointer}
+  .roombtns{margin-left:auto;flex:none;display:flex;gap:6px}
+  .starbtn{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:22px;line-height:1;color:#CBC2B2;cursor:pointer}
   .starbtn.on{color:var(--star);border-color:var(--star);background:#FFF8E1}
+  .rejectbtn{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:18px;line-height:1;color:#CBC2B2;cursor:pointer}
+  .rejectbtn.on{color:var(--danger);border-color:var(--danger);background:#FDECEA}
+  .room.rejected{opacity:.55}
+  .b-reject{background:#FDECEA;color:var(--danger)}
   .srclink{display:inline-block;margin-top:4px;font-size:12.5px;color:var(--room);text-decoration:none;border:1px solid var(--roombg);padding:4px 10px;border-radius:8px;background:#F5F8FF}
   .empty{color:var(--sub);text-align:center;padding:30px 0;font-size:14px}
   footer{color:var(--sub);font-size:12px;text-align:center;margin-top:28px;line-height:1.8}
@@ -67,7 +72,7 @@ TEMPLATE = r"""<!DOCTYPE html>
   <header>
     <h1>同棲物件の候補リスト</h1>
     <div class="meta" id="summary"></div>
-    <div class="hint">★を付けると、二人の画面で共有されます。</div>
+    <div class="hint">★を付けると、二人の画面で共有されます。✕は「なし」の印で、付けた物件は一覧から隠れます（これも共有されます）。「なしも表示」を押すと戻せます。</div>
   </header>
 
   <section class="changes" id="changes"></section>
@@ -80,6 +85,7 @@ TEMPLATE = r"""<!DOCTYPE html>
       <button class="chip" data-status="予備">予備</button>
       <button class="chip star" id="starChip">★のみ</button>
       <button class="chip" id="tokyoChip">東京のみ</button>
+      <button class="chip" id="rejectChip">なしも表示</button>
     </div>
     <div class="chips" id="changeChips">
       <button class="chip on" data-change="">変更：すべて</button>
@@ -100,10 +106,14 @@ TEMPLATE = r"""<!DOCTYPE html>
 const DATA = __DATA_JSON__;
 const DB_URL = "__STAR_DB_URL__";
 const STAR_URL = DB_URL.includes("__STAR") ? null : DB_URL.replace(/\/$/,"") + "/stars.json";
+const REJECT_URL = DB_URL.includes("__STAR") ? null : DB_URL.replace(/\/$/,"") + "/rejects.json";
 const LS_KEY = "dousei-bukken-stars-v1";
+const LS_RKEY = "dousei-bukken-rejects-v1";
 
 let stars = {};
 try { stars = JSON.parse(localStorage.getItem(LS_KEY) || "{}") || {}; } catch(e){ stars = {}; }
+let rejects = {};
+try { rejects = JSON.parse(localStorage.getItem(LS_RKEY) || "{}") || {}; } catch(e){ rejects = {}; }
 
 const yen = n => (Math.round(n*10000)).toLocaleString("ja-JP");
 function fmtMan(n){ return (Math.round(n*100)/100).toString(); }
@@ -163,8 +173,9 @@ function renderChanges(){
   document.getElementById("changes").innerHTML = any ? html : "<h2>今回の変更点</h2><div class='row'>変更はありません</div>";
 }
 
-let filterStatus = "", filterStar = false, filterText = "", filterTokyo = false, filterChange = "";
+let filterStatus = "", filterStar = false, filterText = "", filterTokyo = false, filterChange = "", filterShowRejects = false;
 function roomMatches(b, r){
+  if (!filterShowRejects && rejects[r.id]) return false;
   if (filterChange === "new" && !(r.change && r.change.startsWith("新規"))) return false;
   if (filterChange === "room" && r.change !== "別部屋追加") return false;
   if (filterChange === "upd" && r.change !== "情報更新") return false;
@@ -188,16 +199,21 @@ function renderList(){
     html += `<section class="bldg"><h3>${b.name}</h3><div class="loc">${b.area || ""}${b.station ? " ・ " + b.station : ""}</div>`;
     for (const r of rs){
       const on = !!stars[r.id];
-      html += `<div class="room">
+      const rej = !!rejects[r.id];
+      html += `<div class="room${rej ? " rejected" : ""}">
         <div class="roomtop">
           <div>
             ${r.room ? `<span class="roomname">${r.room}</span> ` : ""}<span class="facts">${r.layout || ""}${r.size ? " ・ " + r.size + "㎡" : ""}</span>
             <div class="badges">
               <span class="badge ${statusCls(r.status)}">${r.status}</span>
               ${r.change ? `<span class="badge ${badgeCls(r.change)}">${r.change}</span>` : ""}
+              ${rej ? `<span class="badge b-reject">なし</span>` : ""}
             </div>
           </div>
-          <button class="starbtn ${on ? "on" : ""}" data-star="${r.id}" aria-label="お気に入り">${on ? "★" : "☆"}</button>
+          <div class="roombtns">
+            <button class="rejectbtn ${rej ? "on" : ""}" data-reject="${r.id}" aria-label="なし">✕</button>
+            <button class="starbtn ${on ? "on" : ""}" data-star="${r.id}" aria-label="お気に入り">${on ? "★" : "☆"}</button>
+          </div>
         </div>
         <div>${priceHTML(r)}</div>
         <div class="facts">${r.kamata_min ? "蒲田まで" + r.kamata_min : ""} ${expiryHTML(r)}</div>
@@ -210,6 +226,7 @@ function renderList(){
   main.innerHTML = html;
   document.getElementById("empty").style.display = shown ? "none" : "block";
   main.querySelectorAll("[data-star]").forEach(btn => btn.addEventListener("click", () => toggleStar(btn.dataset.star)));
+  main.querySelectorAll("[data-reject]").forEach(btn => btn.addEventListener("click", () => toggleReject(btn.dataset.reject)));
 }
 
 /* ===== ★の共有（Firebase Realtime Database の REST API） ===== */
@@ -238,7 +255,34 @@ function toggleStar(id){
   if (stars[id]) delete stars[id]; else stars[id] = true;
   saveLocal(); renderList(); schedulePut();
 }
-document.addEventListener("visibilitychange", () => { if (!document.hidden) syncFromServer(); });
+
+/* ===== 「なし」の共有（Firebase Realtime Database の REST API） ===== */
+function saveLocalRejects(){ try { localStorage.setItem(LS_RKEY, JSON.stringify(rejects)); } catch(e){} }
+let putRejectTimer = null;
+function schedulePutRejects(){
+  if (!REJECT_URL) return;
+  clearTimeout(putRejectTimer);
+  putRejectTimer = setTimeout(() => {
+    fetch(REJECT_URL, { method:"PUT", headers:{"Content-Type":"application/json"}, body: JSON.stringify(rejects) }).catch(()=>{});
+  }, 500);
+}
+function mergeRejectsFromServer(server){
+  if (!server || typeof server !== "object") return false;
+  let changed = false;
+  for (const k of Object.keys(server)) if (server[k] && !rejects[k]){ rejects[k] = true; changed = true; }
+  return changed;
+}
+function syncRejectsFromServer(){
+  if (!REJECT_URL) return;
+  fetch(REJECT_URL).then(r => r.json()).then(server => {
+    if (mergeRejectsFromServer(server)){ saveLocalRejects(); renderList(); schedulePutRejects(); }
+  }).catch(()=>{});
+}
+function toggleReject(id){
+  if (rejects[id]) delete rejects[id]; else rejects[id] = true;
+  saveLocalRejects(); renderList(); schedulePutRejects();
+}
+document.addEventListener("visibilitychange", () => { if (!document.hidden){ syncFromServer(); syncRejectsFromServer(); } });
 
 /* ===== フィルター ===== */
 document.getElementById("statusChips").addEventListener("click", e => {
@@ -267,9 +311,14 @@ document.getElementById("tokyoChip").addEventListener("click", e => {
   e.currentTarget.classList.toggle("on", filterTokyo);
   renderList();
 });
+document.getElementById("rejectChip").addEventListener("click", e => {
+  filterShowRejects = !filterShowRejects;
+  e.currentTarget.classList.toggle("on", filterShowRejects);
+  renderList();
+});
 document.getElementById("search").addEventListener("input", e => { filterText = e.target.value.trim(); renderList(); });
 
-renderSummary(); renderChanges(); renderList(); syncFromServer();
+renderSummary(); renderChanges(); renderList(); syncFromServer(); syncRejectsFromServer();
 </script>
 </body>
 </html>
