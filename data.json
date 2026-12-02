@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "buildings": [
     {
       "name": "ドミール田園調布",
@@ -3490,6 +3490,106 @@
           "source": "エイブル",
           "url": "https://www.able.co.jp/kanagawa/ensen/102037022/list/2k/?p=3&o&i=1",
           "note": "設備・築年・二人入居・借家種別・入居時期未確認"
+        }
+      ]
+    },
+    {
+      "name": "ハウスウイング",
+      "area": "杉並区和泉",
+      "station": "方南町駅徒歩11分",
+      "rooms": [
+        {
+          "id": "house-wing",
+          "room": "2F",
+          "layout": "2LDK",
+          "size": 70.0,
+          "rent": 14.5,
+          "fee": 0,
+          "total": 14.5,
+          "kamata_min": "約50分",
+          "status": "全条件クリア",
+          "change": "新規 12/03",
+          "expiry": null,
+          "source": "なみなみ不動産（DM）",
+          "url": "https://suumo.jp/chintai/bc_100539619260/",
+          "note": "ガス・独立洗面台・温水洗浄便座・2人入居可・普通借家2年確認済み。LDK12帖＋洋室7.5帖×2",
+          "built": 1995,
+          "storage": "収納3か所"
+        }
+      ]
+    },
+    {
+      "name": "ヒルトップマンション",
+      "area": "杉並区本天沼",
+      "station": "荻窪駅徒歩17分",
+      "rooms": [
+        {
+          "id": "hilltop-mansion-207",
+          "room": "207号室",
+          "layout": "3DK",
+          "size": 62.0,
+          "rent": 15.0,
+          "fee": 0,
+          "total": 15.0,
+          "kamata_min": "約46分",
+          "status": "全条件クリア",
+          "change": "新規 12/03",
+          "expiry": null,
+          "source": "なみなみ不動産（DM）",
+          "url": "https://suumo.jp/chintai/jnc_000090465987/",
+          "note": "2024年フルリフォーム・ガスコンロ設置済み・洗面所独立・2人入居可・普通借家2年。12/7退去予定",
+          "built": 1983,
+          "storage": "収納3か所"
+        }
+      ]
+    },
+    {
+      "name": "アズミマンション",
+      "area": "新宿区大久保",
+      "station": "東新宿駅徒歩2分",
+      "rooms": [
+        {
+          "id": "azumi-mansion-3c",
+          "room": "3C",
+          "layout": "2LDK",
+          "size": 41.58,
+          "rent": 14.0,
+          "fee": 0.5,
+          "total": 14.5,
+          "kamata_min": "約40分",
+          "status": "全条件クリア",
+          "change": "新規 12/03",
+          "expiry": null,
+          "source": "なみなみ不動産（DM）",
+          "url": "https://www.eheya.net/detail/300002033002036000001/",
+          "note": "洗面所独立・シャンプードレッサー・ガスコンロ可・2人入居可・普通借家2年・即入居。1973年築（2014年耐震補強済み）、洗濯機は室外置場",
+          "built": 1973,
+          "storage": "押入・シューズボックス"
+        }
+      ]
+    },
+    {
+      "name": "梅影ハイツ",
+      "area": "中野区弥生町",
+      "station": "中野新橋駅徒歩8分",
+      "rooms": [
+        {
+          "id": "umekage-heights-201",
+          "room": "201号室",
+          "layout": "2DK",
+          "size": 35.5,
+          "rent": 12.8,
+          "fee": 0,
+          "total": 12.8,
+          "kamata_min": "約41分",
+          "status": "全条件クリア",
+          "change": "新規 12/03",
+          "expiry": null,
+          "source": "なみなみ不動産（DM）",
+          "url": "https://suumo.jp/chintai/bc_100531818010/",
+          "note": "都市ガス2口コンロ・独立洗面台・温水洗浄便座・2人入居可・普通借家2年・即入居可",
+          "built": 1987,
+          "storage": "物入・クローゼット"
         }
       ]
     }
