@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "buildings": [
     {
       "name": "ドミール田園調布",
@@ -147,7 +147,7 @@
           "url": "https://suumo.jp/chintai/jnc_000110344577/",
           "note": "ガス3口・独立洗面台・ウォシュレットあり",
           "built": 1987,
-          "storage": "クロゼット"
+          "storage": "クロゼット・玄関収納"
         }
       ]
     },
@@ -430,7 +430,7 @@
           "total": 9.3,
           "kamata_min": "約30分",
           "status": "要問合せ",
-          "change": "情報更新",
+          "change": null,
           "expiry": "2026-12-13",
           "source": "SUUMO",
           "url": "https://suumo.jp/chintai/bc_100525417712/",
@@ -480,7 +480,7 @@
           "total": 10.3,
           "kamata_min": "約20〜25分",
           "status": "要問合せ",
-          "change": "情報更新",
+          "change": null,
           "expiry": "2026-12-12",
           "source": "HOME'S",
           "url": "https://www.homes.co.jp/chintai/room/a69dc71a914faf3b9befc279b0f7a1e7bb6d9c92/",
@@ -506,7 +506,7 @@
           "kamata_min": "約20〜25分",
           "status": "要問合せ",
           "change": "情報更新",
-          "expiry": "2026-12-08",
+          "expiry": "2026-12-09",
           "source": "HOME'S",
           "url": "https://www.homes.co.jp/chintai/room/f564b35f0e15e79c2b3b36adee8ef11cce41732d/",
           "note": "ウォシュレット・独立洗面台あり、ガスコンロ・契約形態未確認",
@@ -530,7 +530,7 @@
           "total": 8.5,
           "kamata_min": "約35〜40分",
           "status": "要問合せ",
-          "change": "情報更新",
+          "change": null,
           "expiry": "2026-12-15",
           "source": "HOME'S",
           "url": "https://www.homes.co.jp/chintai/room/6f584db9933418ba902135eeac08c85dfe63751f/",
@@ -556,7 +556,7 @@
           "kamata_min": "約20〜25分",
           "status": "要問合せ",
           "change": "情報更新",
-          "expiry": "2026-12-08",
+          "expiry": "2026-12-09",
           "source": "HOME'S",
           "url": "https://www.homes.co.jp/chintai/room/a09076c72158f0f2d9d2f3d2ee1a58451d943760/",
           "note": "独立洗面台あり、ウォシュレット・ガスコンロ・契約形態未確認",
@@ -581,7 +581,7 @@
           "kamata_min": "約15分",
           "status": "要問合せ",
           "change": "情報更新",
-          "expiry": "2026-12-08",
+          "expiry": "2026-12-09",
           "source": "HOME'S",
           "url": "https://www.homes.co.jp/chintai/room/83e48214e720d609e2444673e34d5305c0199a26/",
           "note": "ウォシュレットあり、独立洗面台・ガスコンロ・契約形態未確認",
@@ -604,7 +604,7 @@
           "total": 12.5,
           "kamata_min": "徒歩約15分",
           "status": "要問合せ",
-          "change": "情報更新",
+          "change": null,
           "expiry": null,
           "source": "ニフティ",
           "url": "https://myhome.nifty.com/rent/tokyo/otaku_ct/higashiyaguchi_tw/2/",
@@ -628,7 +628,7 @@
           "total": 13.8,
           "kamata_min": "約15〜20分",
           "status": "要問合せ",
-          "change": "情報更新",
+          "change": null,
           "expiry": null,
           "source": "goo",
           "url": "https://house.goo.ne.jp/rent/ap/detail/0/13111/6992698016/00340483/x06992698016.html?fr=ndetail",
@@ -654,7 +654,7 @@
           "kamata_min": "約35〜40分",
           "status": "要問合せ",
           "change": "情報更新",
-          "expiry": "2026-12-08",
+          "expiry": "2026-12-09",
           "source": "HOME'S",
           "url": "https://www.homes.co.jp/chintai/room/cd277f6b5208f3e0db7a22dc6ddaffe5eb4ab35e/",
           "note": "独立洗面台・ウォシュレット・ガスコンロ・契約形態未確認",
@@ -753,7 +753,7 @@
           "kamata_min": "約50〜55分",
           "status": "全条件クリア",
           "change": "情報更新",
-          "expiry": "2026-12-10",
+          "expiry": "2026-12-15",
           "source": "住まい探しの窓口",
           "url": "https://www.sumaisagashi-madoguchi.com/search/properties_iel000039_5679434/",
           "note": "ガス3口・独立洗面台・ウォシュレット・普通契約2年確認済み。gooでは賃料13.8万円＋6,000円＝14.4万円の表示あり（記録13.4万円＋0.6万円と食い違い、要確認）複数部屋によるものと推定（103号室13.4万円、他部屋13.8万円、12/1確認）。",
@@ -801,12 +801,12 @@
           "fee": null,
           "total": 13.9,
           "kamata_min": "約45〜50分",
-          "status": "予備",
-          "change": null,
-          "expiry": "2026-12-10",
+          "status": "要問合せ",
+          "change": "情報更新",
+          "expiry": "2026-12-15",
           "source": "住まい探しの窓口",
           "url": "https://www.sumaisagashi-madoguchi.com/search/properties_iel000039_5826863/",
-          "note": "新築。独立洗面台・ウォシュレット・普通契約2年確認済み、コンロ・管理費未確認。入居2027年2月中",
+          "note": "新築。独立洗面台・ウォシュレット・都市ガス・コンロ2口以上・普通契約2年・二人入居可確認済み、管理費未確認。入居2027年2月中",
           "built": 2026,
           "storage": "WIC・床下収納・全居室収納"
         }
@@ -827,8 +827,8 @@
           "total": 13.2,
           "kamata_min": "約50分",
           "status": "予備",
-          "change": null,
-          "expiry": "2026-12-10",
+          "change": "情報更新",
+          "expiry": "2026-12-15",
           "source": "住まい探しの窓口",
           "url": "https://www.sumaisagashi-madoguchi.com/search/properties_iel000039_5824074/",
           "note": "ガス3口・独立洗面台・普通契約2年あり、ウォシュレット未確認。入居2027年2月上旬",
@@ -851,7 +851,7 @@
           "url": "https://campa-student.townhousing.co.jp/building/detail/%E3%83%91%E3%83%BC%E3%82%AF%E3%83%92%E3%83%AB%E3%82%BA%E9%B7%BA%E6%B2%BC%E5%BC%90%E7%95%AA%E9%A4%A8-542424/",
           "note": "309号室。ガス3口・独立洗面台・コンロ2口以上・都市ガス確認済み（スモッカ・goo/SUUMO 2026/11/24-25更新）、ウォシュレット・借家種別未確認。入居2027年1月下旬",
           "built": 1997,
-          "storage": "クローゼット2箇所・全居室収納・シューズボックス"
+          "storage": "クローゼット2箇所・全居室収納・押入・シューズボックス"
         },
         {
           "id": "parkhills-saginuma-3f",
@@ -1023,7 +1023,8 @@
           "source": "goo",
           "url": "https://house.goo.ne.jp/rent/ap/special/1027/area_kanagawa/14136/005.html",
           "note": "洗面所独立あり、ウォシュレット・ガス／コンロ・借家種別未確認。部屋番号未特定",
-          "built": 1999
+          "built": 1999,
+          "storage": "収納スペース"
         }
       ]
     },
@@ -1042,7 +1043,7 @@
           "total": 11.2,
           "kamata_min": "約40分",
           "status": "要問合せ",
-          "change": "情報更新",
+          "change": null,
           "expiry": null,
           "source": "goo",
           "url": "https://house.goo.ne.jp/rent/ap/detail/0/14136/1068343966/00511597/x01068343966.html",
@@ -1115,11 +1116,11 @@
           "total": 12.0,
           "kamata_min": "約30〜35分",
           "status": "要問合せ",
-          "change": null,
-          "expiry": "2026-12-01",
+          "change": "情報更新",
+          "expiry": null,
           "source": "おせっかい不動産",
           "url": "https://family.osekkai-rooms.jp/properties/p-97813-zrfyxv",
-          "note": "独立洗面台・ガス2口・都市ガス・契約期間2年確認済み、ウォシュレット未確認。築57年・木造。入居2027年1月上旬",
+          "note": "独立洗面台・ガス2口・都市ガス・契約期間2年確認済み、ウォシュレット未確認。築57年・木造。入居2027年1月上旬。掲載期限の明示なし（2026/12/2時点で募集中。記録の期限12/01は経過）",
           "built": 1969
         }
       ]
@@ -1139,7 +1140,7 @@
           "total": 10.0,
           "kamata_min": "約30〜35分",
           "status": "要問合せ",
-          "change": "情報更新",
+          "change": null,
           "expiry": null,
           "source": "おせっかい不動産",
           "url": "https://family.osekkai-rooms.jp/properties/p-96539-rldwd7",
@@ -1267,30 +1268,6 @@
           "url": "https://www.able.co.jp/tokyo/ensen/103113004/list/2k/",
           "note": "バス・トイレ別のみ確認、その他設備・契約未確認。築33年。情報登録日2026/11/20",
           "built": 1993
-        }
-      ]
-    },
-    {
-      "name": "ヴェルドール芳花園",
-      "area": "大田区仲池上1丁目",
-      "station": "西馬込駅徒歩10分",
-      "rooms": [
-        {
-          "id": "verdore-hoshikaen-3f",
-          "room": "3階",
-          "layout": "2DK",
-          "size": 38.38,
-          "rent": 12.5,
-          "fee": 0.7,
-          "total": 13.2,
-          "kamata_min": "約30〜35分",
-          "status": "要問合せ",
-          "change": null,
-          "expiry": null,
-          "source": "いい部屋ネット",
-          "url": "https://www.eheya.net/tokyo/area/13111/search/?highlight_property_full_id=300001013274679000001",
-          "note": "独立洗面台あり、ウォシュレット・ガス口数・契約形態未確認",
-          "built": 1988
         }
       ]
     },
@@ -1446,7 +1423,7 @@
           "total": 10.5,
           "kamata_min": "約30〜35分",
           "status": "要問合せ",
-          "change": "情報更新",
+          "change": null,
           "expiry": null,
           "source": "いい部屋ネット",
           "url": "https://www.eheya.net/tokyo/area/13111/search/?highlight_property_full_id=300001013286603000001",
@@ -1499,7 +1476,8 @@
           "expiry": null,
           "source": "いい部屋ネット",
           "url": "https://www.eheya.net/category/twodk/kanagawa/station/22660/search/",
-          "note": "設備・契約形態未確認。築56年（他表記では築59年）"
+          "note": "設備・契約形態未確認。築56年（他表記では築59年）",
+          "built": 1970
         }
       ]
     },
@@ -1567,7 +1545,7 @@
           "kamata_min": "約30〜35分",
           "status": "要問合せ",
           "change": "情報更新",
-          "expiry": "2026-12-08",
+          "expiry": "2026-12-09",
           "source": "スモッカ",
           "url": "https://smocca.jp/bukken/detail/z_2_e3b1533dc72894720adffe28657edf1b",
           "note": "ガスコンロ対応・温水洗浄便座・洗面所独立・都市ガス・普通借家2年確認済み、コンロ口数未確認。築1984年・木造戸建、即入居可",
@@ -1591,11 +1569,11 @@
           "total": 10.0,
           "kamata_min": "徒歩約13分",
           "status": "要問合せ",
-          "change": null,
+          "change": "情報更新",
           "expiry": null,
           "source": "ニフティ",
           "url": "https://myhome.nifty.com/rent/tokyo/kamata_st/?r3=22&ex3=1",
-          "note": "バス・トイレ別のみ確認、独立洗面台・ウォシュレット・ガス口数・契約形態未確認。築35年・軽量鉄骨造",
+          "note": "バス・トイレ別のみ確認、独立洗面台・ウォシュレット・ガス口数・契約形態未確認。築35年・軽量鉄骨造。101号室。",
           "built": 1991
         }
       ]
@@ -1615,11 +1593,11 @@
           "total": 11.8,
           "kamata_min": "約15〜20分",
           "status": "要問合せ",
-          "change": null,
+          "change": "情報更新",
           "expiry": null,
           "source": "ニフティ",
           "url": "https://myhome.nifty.com/rent/tokyo/keikyukamata_st/?r3=22",
-          "note": "バス・トイレ別のみ確認、独立洗面台・ウォシュレット・ガス口数・契約形態未確認。築39年・RC造",
+          "note": "バス・トイレ別のみ確認、独立洗面台・ウォシュレット・ガス口数・契約形態未確認。築39年・RC造。201号室。",
           "built": 1987
         }
       ]
@@ -1721,29 +1699,6 @@
       ]
     },
     {
-      "name": "ハイツフォレスト",
-      "area": "川崎市高津区千年",
-      "station": "武蔵新城駅徒歩17分",
-      "rooms": [
-        {
-          "id": "heights-forest-2f",
-          "room": "2階",
-          "layout": "3DK",
-          "size": 52.0,
-          "rent": 9.0,
-          "fee": 0.2,
-          "total": 9.2,
-          "kamata_min": "約40〜45分",
-          "status": "要問合せ",
-          "change": null,
-          "expiry": null,
-          "source": "HOME'S",
-          "url": "https://www.homes.co.jp/chintai/ltag/5843/kanagawa/tsudayama_00661-st/list/",
-          "note": "独立洗面台あり、ウォシュレット・ガス口数・借家種別未確認。2024年4月リフォーム済み、閑静な住宅街"
-        }
-      ]
-    },
-    {
       "name": "メイゾン茨田",
       "area": "大田区大森東5丁目",
       "station": "大森町駅徒歩17分",
@@ -1799,11 +1754,11 @@
           "total": 14.0,
           "kamata_min": "約20分",
           "status": "要問合せ",
-          "change": null,
+          "change": "情報更新",
           "expiry": "2026-12-05",
           "source": "DaVinci",
           "url": "https://forent.7771.co.jp/detail.asp?w_no=7708",
-          "note": "洗面台・温水洗浄便座・3口以上ガスコンロ・バス・トイレ別・契約期間2年確認済み、独立洗面台の「独立」・借家種別未確認。情報公開日2026/11/26",
+          "note": "洗面台・温水洗浄便座・3口以上ガスコンロ・バス・トイレ別・契約期間2年確認済み、独立洗面台の「独立」・借家種別未確認。情報公開日2026/11/28",
           "built": 1990,
           "storage": "クローゼット・収納スペース"
         }
@@ -1900,7 +1855,9 @@
           "expiry": null,
           "source": "goo",
           "url": "https://house.ocn.ne.jp/sp/chintai/special/1042/area_tokyo/13111/046.html",
-          "note": "建物名未特定。バス・トイレ別のみ確認、独立洗面台・ウォシュレット・ガス口数・契約形態未確認。築41年7ヶ月・最上階角部屋"
+          "note": "建物名未特定。バス・トイレ別のみ確認、独立洗面台・ウォシュレット・ガス口数・契約形態未確認。築41年7ヶ月・最上階角部屋",
+          "built": 1985,
+          "storage": "収納スペース"
         }
       ]
     },
@@ -1944,7 +1901,7 @@
           "total": 11.29,
           "kamata_min": "約23分",
           "status": "要問合せ",
-          "change": "情報更新",
+          "change": null,
           "expiry": "2026-12-16",
           "source": "ニフティ",
           "url": "https://myhome.nifty.com/rent/tokyo/otaku_ct/detail_e9ab01932e6e3cd6ac3dbe8a1e26db38/",
@@ -2111,7 +2068,7 @@
           "total": 10.0,
           "kamata_min": "約20〜25分",
           "status": "要問合せ",
-          "change": "情報更新",
+          "change": null,
           "expiry": null,
           "source": "ハウスコム",
           "url": "https://www.housecom.jp/build_5904118/",
@@ -2184,11 +2141,11 @@
           "total": 13.8,
           "kamata_min": "約25〜30分",
           "status": "要問合せ",
-          "change": null,
+          "change": "情報更新",
           "expiry": null,
           "source": "いい部屋ネット",
           "url": "https://www.eheya.net/detail/300001223308411000001/",
-          "note": "独立洗面台・ガスコンロ付・都市ガス・普通賃貸借契約24ヶ月確認済み、ウォシュレット・コンロ口数未確認。敷金・礼金ゼロ。情報更新日2026/11/28",
+          "note": "独立洗面台・ガスコンロ付・都市ガス・普通賃貸借契約24ヶ月確認済み、ウォシュレット・コンロ口数未確認。敷金・礼金ゼロ。情報更新日2026/12/02",
           "built": 1988
         }
       ]
@@ -2209,7 +2166,7 @@
           "kamata_min": "約25分",
           "status": "要問合せ",
           "change": "情報更新",
-          "expiry": "2026-12-08",
+          "expiry": "2026-12-09",
           "source": "ニフティ",
           "url": "https://myhome.nifty.com/rent/tokyo/shinagawaku_ct/detail_fa7d7fe3b94937feb30cbe836addb611/",
           "note": "洗面所独立・コンロ2口以上・ガスコンロ対応・都市ガス・普通借家2年確認済み、ウォシュレットはニフティ詳細では未確認（goo/SUUMOでは温水洗浄便座ありの表示）。2DK確認。合計ちょうど14.0万円"
@@ -2265,29 +2222,6 @@
       ]
     },
     {
-      "name": "テラスワン",
-      "area": "世田谷区上北沢5丁目",
-      "station": "八幡山駅徒歩4分",
-      "rooms": [
-        {
-          "id": "terrace-one-2f",
-          "room": "2階",
-          "layout": "2DK",
-          "size": 38.52,
-          "rent": 10.3,
-          "fee": 0.2,
-          "total": 10.5,
-          "kamata_min": "約50〜55分",
-          "status": "要問合せ",
-          "change": null,
-          "expiry": null,
-          "source": "ニフティ",
-          "url": "https://myhome.nifty.com/rent/tokyo/setagayaku_ct/5/?r3=22",
-          "note": "コンロ2口以上・バス・トイレ別確認済み、独立洗面台・ウォシュレット・借家種別未確認"
-        }
-      ]
-    },
-    {
       "name": "ヴィラコート用賀",
       "area": "世田谷区用賀3丁目",
       "station": "桜新町駅徒歩7分",
@@ -2336,29 +2270,6 @@
       ]
     },
     {
-      "name": "グランデュール奥沢",
-      "area": "世田谷区奥沢3丁目",
-      "station": "奥沢駅徒歩6分",
-      "rooms": [
-        {
-          "id": "grandeur-okuzawa-2f",
-          "room": "2階",
-          "layout": "2DK",
-          "size": 43.8,
-          "rent": 13.5,
-          "fee": 0.0,
-          "total": 13.5,
-          "kamata_min": "約35〜40分",
-          "status": "要問合せ",
-          "change": null,
-          "expiry": null,
-          "source": "ニフティ",
-          "url": "https://myhome.nifty.com/rent/tokyo/setagayaku_ct/5/?r3=22",
-          "note": "バス・トイレ別確認済み、独立洗面台・ウォシュレット・コンロ口数・借家種別未確認"
-        }
-      ]
-    },
-    {
       "name": "ペイズリーパーク",
       "area": "世田谷区代田4丁目",
       "station": "東松原駅徒歩5分",
@@ -2397,7 +2308,7 @@
           "total": 13.3,
           "kamata_min": "約40〜45分",
           "status": "要問合せ",
-          "change": "情報更新",
+          "change": null,
           "expiry": null,
           "source": "ニフティ",
           "url": "https://myhome.nifty.com/rent/tokyo/setagayaku_ct/5/?r3=22",
@@ -2426,7 +2337,8 @@
           "expiry": null,
           "source": "ニフティ",
           "url": "https://myhome.nifty.com/rent/tokyo/setagayaku_ct/5/?r3=22",
-          "note": "バス・トイレ別確認済み、独立洗面台・ウォシュレット・コンロ口数・借家種別未確認"
+          "note": "バス・トイレ別確認済み、独立洗面台・ウォシュレット・コンロ口数・借家種別未確認",
+          "built": 1987
         }
       ]
     },
@@ -2449,7 +2361,8 @@
           "expiry": null,
           "source": "ニフティ",
           "url": "https://myhome.nifty.com/rent/tokyo/setagayaku_ct/5/?r3=22",
-          "note": "コンロ2口以上・バス・トイレ別確認済み、独立洗面台・ウォシュレット・借家種別未確認"
+          "note": "コンロ2口以上・バス・トイレ別確認済み、独立洗面台・ウォシュレット・借家種別未確認",
+          "built": 1988
         }
       ]
     },
@@ -2472,7 +2385,8 @@
           "expiry": null,
           "source": "ニフティ",
           "url": "https://myhome.nifty.com/rent/tokyo/setagayaku_ct/5/?r3=22",
-          "note": "バス・トイレ別確認済み、独立洗面台・ウォシュレット・コンロ口数・借家種別未確認。最寄り駅まで徒歩16分と遠め"
+          "note": "バス・トイレ別確認済み、独立洗面台・ウォシュレット・コンロ口数・借家種別未確認。最寄り駅まで徒歩16分と遠め",
+          "built": 1988
         }
       ]
     },
@@ -2564,7 +2478,7 @@
           "kamata_min": "約50〜55分",
           "status": "要問合せ",
           "change": "情報更新",
-          "expiry": "2026-12-07",
+          "expiry": "2026-12-08",
           "source": "AIホームズくん（HOME'S）",
           "url": "https://www.homes.co.jp/chintai/b-56080141485/",
           "note": "ガスコンロ設置済・コンロ三口・洗面所独立・温水洗浄便座・都市ガス確認済み、借家種別未確認。入居2027年1月下旬",
@@ -2588,7 +2502,7 @@
           "total": 11.5,
           "kamata_min": "約45〜50分",
           "status": "要問合せ",
-          "change": "情報更新",
+          "change": null,
           "expiry": null,
           "source": "いい部屋ネット",
           "url": "https://www.eheya.net/kanagawa/area/14134/search/?highlight_property_full_id=300001213070383000001",
@@ -2612,7 +2526,7 @@
           "total": 11.5,
           "kamata_min": "約40分",
           "status": "要問合せ",
-          "change": "情報更新",
+          "change": null,
           "expiry": "2026-12-09",
           "source": "AIホームズくん（HOME'S）",
           "url": "https://www.homes.co.jp/chintai/room/92ca24c8ecc7d949bdf297a89f76a86b94dd60e6/",
@@ -2669,29 +2583,6 @@
       ]
     },
     {
-      "name": "belposto久が原south",
-      "area": "大田区久が原4丁目30-20",
-      "station": "千鳥町駅徒歩7分",
-      "rooms": [
-        {
-          "id": "belposto-kugahara-south-102",
-          "room": "102号室",
-          "layout": "2DK",
-          "size": 31.0,
-          "rent": 8.8,
-          "fee": 0.2,
-          "total": 9.0,
-          "kamata_min": "約30分",
-          "status": "要問合せ",
-          "change": null,
-          "expiry": "2026-12-13",
-          "source": "ニフティ",
-          "url": "https://myhome.nifty.com/rent/tokyo/otaku_ct/detail_69c9c0def24639759994ffd62042e890/",
-          "note": "バス・トイレ別・温水洗浄便座・洗面所独立・コンロ2口以上確認済み、ガス種別・借家種別未確認。情報公開日2026/11/30、有効期限2026/12/13"
-        }
-      ]
-    },
-    {
       "name": "プライム久が原",
       "area": "大田区南久が原1丁目",
       "station": "千鳥町駅徒歩5分",
@@ -2710,7 +2601,8 @@
           "expiry": null,
           "source": "ニフティ",
           "url": "https://myhome.nifty.com/rent/tokyo/otaku_ct/?r3=22",
-          "note": "バス・トイレ別のみ確認、独立洗面台・ウォシュレット・コンロ・借家種別未確認"
+          "note": "バス・トイレ別のみ確認、独立洗面台・ウォシュレット・コンロ・借家種別未確認",
+          "built": 1993
         }
       ]
     },
@@ -2733,7 +2625,8 @@
           "expiry": null,
           "source": "ニフティ",
           "url": "https://myhome.nifty.com/rent/tokyo/otaku_ct/?r3=22",
-          "note": "バス・トイレ別のみ確認、独立洗面台・ウォシュレット・コンロ・借家種別未確認"
+          "note": "バス・トイレ別のみ確認、独立洗面台・ウォシュレット・コンロ・借家種別未確認",
+          "built": 1993
         }
       ]
     },
@@ -2756,30 +2649,8 @@
           "expiry": null,
           "source": "ニフティ",
           "url": "https://myhome.nifty.com/rent/tokyo/otaku_ct/?r3=22",
-          "note": "バス・トイレ別のみ確認、独立洗面台・ウォシュレット・コンロ・借家種別未確認"
-        }
-      ]
-    },
-    {
-      "name": "ミキハイツ",
-      "area": "大田区南馬込6丁目",
-      "station": "西馬込駅徒歩6分",
-      "rooms": [
-        {
-          "id": "miki-heights-2f",
-          "room": "2階",
-          "layout": "2DK",
-          "size": 40.92,
-          "rent": 10.3,
-          "fee": 0.0,
-          "total": 10.3,
-          "kamata_min": "約35〜40分",
-          "status": "要問合せ",
-          "change": null,
-          "expiry": null,
-          "source": "ニフティ",
-          "url": "https://myhome.nifty.com/rent/tokyo/otaku_ct/?r3=22",
-          "note": "バス・トイレ別のみ確認、独立洗面台・ウォシュレット・コンロ・借家種別未確認"
+          "note": "バス・トイレ別のみ確認、独立洗面台・ウォシュレット・コンロ・借家種別未確認",
+          "built": 1993
         }
       ]
     },
@@ -2802,7 +2673,8 @@
           "expiry": null,
           "source": "ニフティ",
           "url": "https://myhome.nifty.com/rent/tokyo/otaku_ct/?r3=22",
-          "note": "バス・トイレ別・追い炊き機能確認済み、独立洗面台・ウォシュレット・コンロ・借家種別未確認。木造・築54年"
+          "note": "バス・トイレ別・追い炊き機能確認済み、独立洗面台・ウォシュレット・コンロ・借家種別未確認。木造・築54年",
+          "built": 1972
         }
       ]
     },
@@ -2869,7 +2741,7 @@
           "total": 14.0,
           "kamata_min": "約40〜45分",
           "status": "要問合せ",
-          "change": "情報更新",
+          "change": null,
           "expiry": null,
           "source": "ニフティ",
           "url": "https://myhome.nifty.com/rent/tokyo/shinagawaku_ct/?r3=22",
@@ -2957,12 +2829,13 @@
           "total": 8.95,
           "kamata_min": "約45分",
           "status": "予備",
-          "change": null,
+          "change": "情報更新",
           "expiry": null,
           "source": "goodroom",
           "url": "https://www.goodrooms.jp/tokyo/search/estate_list/?sort=new_rent_desc",
-          "note": "都外のため予備。賃貸EXに[NEW]表示あり（goodroomでの再確認は未了）",
-          "built": 2008
+          "note": "都外のため予備。賃貸EXに[NEW]表示あり（goodroomでの再確認は未了）。二人暮らし可確認済み。",
+          "built": 2008,
+          "storage": "収納スペース"
         }
       ]
     },
@@ -2998,7 +2871,7 @@
           "total": 13.2,
           "kamata_min": "徒歩約10分",
           "status": "全条件クリア",
-          "change": "別部屋追加",
+          "change": null,
           "expiry": null,
           "source": "goodroom",
           "url": "https://www.goodrooms.jp/tokyo/detail/001/1001736826/",
@@ -3053,30 +2926,6 @@
           "url": "https://myhome.nifty.com/rent/tokyo/setagayaku_ct/noge_tw/",
           "note": "設備・契約形態未確認。築53年・RC",
           "built": 1973
-        }
-      ]
-    },
-    {
-      "name": "綴マンション",
-      "area": "世田谷区野毛2丁目",
-      "station": "上野毛駅徒歩15分",
-      "rooms": [
-        {
-          "id": "tsuzuri-mansion-2f",
-          "room": "2階",
-          "layout": "2DK",
-          "size": 42.3,
-          "rent": 10.3,
-          "fee": 0.0,
-          "total": 10.3,
-          "kamata_min": "約35〜40分",
-          "status": "要問合せ",
-          "change": null,
-          "expiry": null,
-          "source": "ニフティ",
-          "url": "https://myhome.nifty.com/rent/tokyo/setagayaku_ct/noge_tw/",
-          "note": "バス・トイレ別・追い炊き確認済み、独立洗面台・ウォシュレット・コンロ・借家種別未確認。築35年・RC",
-          "built": 1991
         }
       ]
     },
@@ -3145,7 +2994,7 @@
           "expiry": null,
           "source": "いい部屋ネット",
           "url": "https://www.eheya.net/kanagawa/area/14133/search/?highlight_property_full_id=300001223327866000001",
-          "note": "設備・契約形態未確認。築37年都市ガス・システムキッチン・バス・トイレ別確認済み、独立洗面台・ウォシュレット・借家種別未確認。",
+          "note": "築37年。都市ガス・システムキッチン・バス・トイレ別・コンロ2口以上・二人入居可・入居2026年12月上旬確認済み、独立洗面台・ウォシュレット・借家種別未確認。",
           "built": 1989
         }
       ]
@@ -3165,7 +3014,7 @@
           "total": 14.3,
           "kamata_min": "約40〜45分",
           "status": "要問合せ",
-          "change": "情報更新",
+          "change": null,
           "expiry": "2026-12-08",
           "source": "goo",
           "url": "https://house.goo.ne.jp/rent/ap/detail/4/13109/1305310048619/130531/x41305310048619.html",
@@ -3190,13 +3039,13 @@
           "total": 14.5,
           "kamata_min": "約20〜25分",
           "status": "要問合せ",
-          "change": "新規 12/01",
+          "change": null,
           "expiry": null,
           "source": "goo",
           "url": "https://house.goo.ne.jp/rent/ap/detail/0/13111/1127795037/00270760/x01127795037.html",
           "note": "洗面所独立・都市ガス・ガスコンロ可・クローゼット確認済み、ウォシュレット・二人入居・コンロ口数・借家種別未確認。入居2027年1月中旬",
           "built": 1996,
-          "storage": "クローゼット"
+          "storage": "クローゼット・収納スペース"
         },
         {
           "id": "cherry-heim-3-2ldk",
@@ -3208,78 +3057,31 @@
           "total": 15.0,
           "kamata_min": "約20〜25分",
           "status": "要問合せ",
-          "change": "別部屋追加",
+          "change": "情報更新",
           "expiry": null,
           "source": "goo",
           "url": "https://house.goo.ne.jp/rent/ap/detail/1/13111/030H100538765482/071816120/x1030H100538765482.html",
-          "note": "入居2027年1月下旬。設備・借家種別未確認",
-          "built": 1996
-        }
-      ]
-    },
-    {
-      "name": "グランメゾン市野倉",
-      "area": "大田区中央4丁目",
-      "station": "大森駅徒歩20分",
-      "rooms": [
+          "note": "入居2027年1月下旬。洗面所独立・都市ガス・ガスコンロ可・収納スペース・普通借家2年確認済み、ウォシュレット未確認。",
+          "built": 1996,
+          "storage": "収納スペース"
+        },
         {
-          "id": "grand-maison-ichinokura-1f",
-          "room": "1階",
-          "layout": "3LDK",
-          "size": 57.09,
+          "id": "cherry-heim-3-2ldk-52",
+          "room": "2階",
+          "layout": "2LDK",
+          "size": 52.6,
           "rent": 14.5,
           "fee": 0.0,
           "total": 14.5,
-          "kamata_min": "約25〜30分",
-          "status": "要問合せ",
-          "change": "新規 12/01",
-          "expiry": null,
-          "source": "いい部屋ネット",
-          "url": "https://www.eheya.net/tokyo/area/13111/search/?highlight_property_full_id=300001013280654000001",
-          "note": "設備・借家種別・入居時期未確認",
-          "built": 1994
-        }
-      ]
-    },
-    {
-      "name": "EMINENCE",
-      "area": "川崎市高津区明津",
-      "station": "元住吉駅バス12分",
-      "rooms": [
-        {
-          "id": "eminence-2f",
-          "room": "2階",
-          "layout": "2LDK",
-          "size": 56.25,
-          "rent": 13.5,
-          "fee": 0.8,
-          "total": 14.3,
-          "kamata_min": "約45〜50分",
-          "status": "要問合せ",
-          "change": "新規 12/01",
-          "expiry": null,
-          "source": "賃貸EX",
-          "url": "https://chintai-ex.jp/search/town/14134000001/special/ekichika",
-          "note": "二人暮らし可・バス・トイレ別確認済み、ウォシュレット・ガス種別・コンロ口数・借家種別・入居時期未確認",
-          "built": 2013,
-          "storage": "収納スペース（ウォークインクローゼット）"
-        },
-        {
-          "id": "eminence-3f",
-          "room": "3階",
-          "layout": "2LDK",
-          "size": 56.25,
-          "rent": 13.8,
-          "fee": 0.9,
-          "total": 14.7,
-          "kamata_min": "約45〜50分",
+          "kamata_min": "約20〜25分",
           "status": "要問合せ",
           "change": "別部屋追加",
           "expiry": null,
-          "source": "賃貸EX",
-          "url": "https://chintai-ex.jp/search/town/14134000001/special/ekichika",
-          "note": "二人暮らし可・バス・トイレ別確認済み、ウォシュレット・ガス種別・コンロ口数・借家種別・入居時期未確認",
-          "built": 2013
+          "source": "goo",
+          "url": "https://house.goo.ne.jp/sp/chintai/detail/1/030H100538831667/107039021/x1030H100538831667.html",
+          "note": "洗面所独立・都市ガス・二人入居可確認済み、ウォシュレット・コンロ口数・借家種別未確認。入居2027年1月中旬。建物名はgooページに記載なし。住所・築年月・階数がチェリーハイムⅢと一致するため同建物の別部屋と推定（要確認）",
+          "built": 1996,
+          "storage": "収納2間・クローゼット・押入・シューズボックス"
         }
       ]
     },
@@ -3298,12 +3100,13 @@
           "total": 12.8,
           "kamata_min": "約20〜25分",
           "status": "要問合せ",
-          "change": "新規 12/01",
-          "expiry": "2026-12-08",
+          "change": "情報更新",
+          "expiry": "2026-12-09",
           "source": "AIホームズくん（HOME'S）",
           "url": "https://www.homes.co.jp/chintai/b-37052250067091",
           "note": "独立洗面台・温水洗浄便座・ガスコンロ2口確認済み、借家種別未確認。入居2027年1月中旬",
-          "built": 1991
+          "built": 1991,
+          "storage": "シューズボックス"
         }
       ]
     },
@@ -3322,7 +3125,7 @@
           "total": 10.6,
           "kamata_min": "約45〜50分",
           "status": "要問合せ",
-          "change": "新規 12/01",
+          "change": null,
           "expiry": "2026-12-07",
           "source": "AIホームズくん（HOME'S）",
           "url": "https://www.homes.co.jp/chintai/b-1193650024068",
@@ -3346,8 +3149,8 @@
           "total": 11.4,
           "kamata_min": "約35〜40分",
           "status": "要問合せ",
-          "change": "新規 12/01",
-          "expiry": "2026-12-15",
+          "change": "情報更新",
+          "expiry": "2026-12-16",
           "source": "AIホームズくん（HOME'S）",
           "url": "https://www.homes.co.jp/chintai/b-37010580394753",
           "note": "独立洗面台・温水洗浄便座・ガスコンロ2口確認済み、借家種別・入居時期未確認",
@@ -3370,7 +3173,7 @@
           "total": 13.8,
           "kamata_min": "約55〜60分",
           "status": "予備",
-          "change": "新規 12/01",
+          "change": null,
           "expiry": null,
           "source": "ニフティ",
           "url": "https://myhome.nifty.com/rent/tokyo/setagayaku_ct/5/?r3=22",
@@ -3394,11 +3197,299 @@
           "total": 12.2,
           "kamata_min": "約35〜40分",
           "status": "予備",
-          "change": "新規 12/01",
+          "change": null,
           "expiry": null,
           "source": "東急住宅リース",
           "url": "https://rent.tokyu-housing-lease.co.jp/rent_search/%E6%9D%B1%E6%AD%A6%E4%BA%80%E6%88%B8%E7%B7%9A-%E6%9D%B1%E6%80%A5%E7%9B%AE%E9%BB%92%E7%B7%9A-%E4%BA%AC%E6%80%A5%E7%A9%BA%E6%B8%AF%E7%B7%9A-%E9%9D%99%E5%B2%A1%E9%89%84%E9%81%93%E9%9D%99%E5%B2%A1%E6%B8%85%E6%B0%B4%E7%B7%9A-%E9%98%AA%E5%92%8C%E7%B7%9A-%E5%A4%A7%E9%98%AA%E3%83%A1%E3%83%88%E3%83%AD%E4%BB%8A%E9%87%8C%E7%AD%8B%E7%B7%9A/2K%E3%83%BB2DK%E3%83%BB2LDK%28%E8%B3%83%E8%B2%B8%29",
           "note": "設備・築年・入居時期・借家種別未確認"
+        }
+      ]
+    },
+    {
+      "name": "ラ・サーナ",
+      "area": "川崎市高津区上作延1丁目4-48",
+      "station": "津田山駅徒歩13分",
+      "rooms": [
+        {
+          "id": "la-sana-102",
+          "room": "102号室",
+          "layout": "2LDK",
+          "size": 50.04,
+          "rent": 13.01,
+          "fee": 0.5,
+          "total": 13.51,
+          "kamata_min": "約35〜40分",
+          "status": "要問合せ",
+          "change": "新規 12/02",
+          "expiry": null,
+          "source": "AIホームズくん（HOME’S）",
+          "url": "https://www.homes.co.jp/chintai/b-1432080084296/",
+          "note": "独立洗面台・温水洗浄便座・ガスコンロ2口確認済み、契約形態未確認。入居2026年12月下旬、新築",
+          "built": 2026
+        }
+      ]
+    },
+    {
+      "name": "シャインテラス・アベニール",
+      "area": "川崎市宮前区平4丁目1-2",
+      "station": "宮前平駅徒歩27分",
+      "rooms": [
+        {
+          "id": "shine-terrace-avenir",
+          "room": "",
+          "layout": "2LDK",
+          "size": 48.61,
+          "rent": 11.47,
+          "fee": 0.6,
+          "total": 12.07,
+          "kamata_min": "約45〜50分",
+          "status": "要問合せ",
+          "change": "新規 12/02",
+          "expiry": null,
+          "source": "AIホームズくん（HOME’S）",
+          "url": "https://www.homes.co.jp/chintai/b-1151160084446/",
+          "note": "独立洗面台・温水洗浄便座・ガスコンロ2口確認済み、契約形態未確認。即入居可、新築。駅まで徒歩27分と遠め",
+          "built": 2026,
+          "storage": "床下収納・ウォークインクローゼット"
+        }
+      ]
+    },
+    {
+      "name": "ハウス長久保II",
+      "area": "川崎市麻生区高石3丁目8-5",
+      "station": "百合ヶ丘駅徒歩8分",
+      "rooms": [
+        {
+          "id": "house-nagakubo-2-201",
+          "room": "201号室",
+          "layout": "2LDK",
+          "size": 54.96,
+          "rent": 13.0,
+          "fee": 0.5,
+          "total": 13.5,
+          "kamata_min": "約55〜60分",
+          "status": "要問合せ",
+          "change": "新規 12/02",
+          "expiry": null,
+          "source": "AIホームズくん（HOME’S）",
+          "url": "https://www.homes.co.jp/chintai/b-1193650024069/",
+          "note": "独立洗面台・温水洗浄便座・ガスコンロ3口・ロフト付き確認済み、契約形態未確認。入居2027年2月中旬",
+          "built": 2025
+        }
+      ]
+    },
+    {
+      "name": "グランドラインⅡ",
+      "area": "大田区東蒲田1丁目",
+      "station": "梅屋敷駅徒歩4分",
+      "rooms": [
+        {
+          "id": "grand-line-2-1f",
+          "room": "1階",
+          "layout": "2LDK",
+          "size": 50.3,
+          "rent": 13.5,
+          "fee": 0.7,
+          "total": 14.2,
+          "kamata_min": "約20〜25分",
+          "status": "全条件クリア",
+          "change": "新規 12/02",
+          "expiry": null,
+          "source": "goo",
+          "url": "https://house.goo.ne.jp/sp/chintai/detail/1/030H100538881071/087209050/x1030H100538881071.html",
+          "note": "洗面所独立・温水洗浄便座・コンロ3口以上・都市ガス・二人入居可・普通借家2年確認済み。入居相談。SUUMO掲載（goo経由）",
+          "built": 2013,
+          "storage": "収納スペース・クローゼット・シューズボックス"
+        }
+      ]
+    },
+    {
+      "name": "プロスパーハイム",
+      "area": "大田区蒲田2丁目22-5",
+      "station": "梅屋敷駅徒歩3分",
+      "rooms": [
+        {
+          "id": "prosper-heim-201",
+          "room": "201号室",
+          "layout": "2LDK",
+          "size": 48.21,
+          "rent": 14.5,
+          "fee": 0.5,
+          "total": 15.0,
+          "kamata_min": "約20分",
+          "status": "要問合せ",
+          "change": "新規 12/02",
+          "expiry": null,
+          "source": "HOME’S",
+          "url": "https://www.homes.co.jp/chintai/ltag/5594/tokyo/ikegami_05124-st/list/",
+          "note": "設備・二人入居・借家種別・入居時期未確認",
+          "built": 1988
+        }
+      ]
+    },
+    {
+      "name": "サンハイム久が原",
+      "area": "大田区久が原2丁目",
+      "station": "西馬込駅徒歩11分",
+      "rooms": [
+        {
+          "id": "sunheim-kugahara-101",
+          "room": "101号室",
+          "layout": "2DK",
+          "size": 38.5,
+          "rent": 9.5,
+          "fee": 0.5,
+          "total": 10.0,
+          "kamata_min": "約35〜40分",
+          "status": "要問合せ",
+          "change": "新規 12/02",
+          "expiry": null,
+          "source": "HOME’S",
+          "url": "https://www.homes.co.jp/chintai/ltag/5594/tokyo/ikegami_05124-st/list/",
+          "note": "設備・二人入居・借家種別未確認。即入居可",
+          "built": 1994
+        }
+      ]
+    },
+    {
+      "name": "ハイム花房",
+      "area": "大田区上池台5丁目35-10",
+      "station": "西馬込駅徒歩11分",
+      "rooms": [
+        {
+          "id": "heim-hanafusa-301",
+          "room": "301号室",
+          "layout": "2DK",
+          "size": 40.47,
+          "rent": 11.0,
+          "fee": 0.5,
+          "total": 11.5,
+          "kamata_min": "約35〜40分",
+          "status": "要問合せ",
+          "change": "新規 12/02",
+          "expiry": null,
+          "source": "HOME’S",
+          "url": "https://www.homes.co.jp/chintai/ltag/5594/tokyo/ikegami_05124-st/list/?page=2",
+          "note": "設備・二人入居・借家種別未確認。即入居可",
+          "built": 1986
+        }
+      ]
+    },
+    {
+      "name": "橋本ハイツ",
+      "area": "大田区久が原5丁目",
+      "station": "池上駅徒歩12分",
+      "rooms": [
+        {
+          "id": "hashimoto-heights-202",
+          "room": "202号室",
+          "layout": "2DK",
+          "size": 31.5,
+          "rent": 9.3,
+          "fee": 0.2,
+          "total": 9.5,
+          "kamata_min": "約35分",
+          "status": "予備",
+          "change": "新規 12/02",
+          "expiry": null,
+          "source": "HOME’S",
+          "url": "https://www.homes.co.jp/chintai/ltag/5594/tokyo/ikegami_05124-st/list/?page=2",
+          "note": "設備・二人入居・借家種別未確認。31.5㎡と狭め。即入居可",
+          "built": 1987
+        }
+      ]
+    },
+    {
+      "name": "グリーンハイツ 東",
+      "area": "板橋区東新町1丁目",
+      "station": "ときわ台駅徒歩12分",
+      "rooms": [
+        {
+          "id": "green-heights-higashi-1f",
+          "room": "1階",
+          "layout": "2DK",
+          "size": 43.47,
+          "rent": 9.5,
+          "fee": 0.0,
+          "total": 9.5,
+          "kamata_min": "約55〜60分",
+          "status": "予備",
+          "change": "新規 12/02",
+          "expiry": null,
+          "source": "アットホーム",
+          "url": "https://www.athome.co.jp/bldg-library/tokyo/itabashi/4222608/",
+          "note": "設備・二人入居・借家種別・入居時期未確認。蒲田まで1時間ギリギリ",
+          "built": 2000
+        }
+      ]
+    },
+    {
+      "name": "野沢1丁目（建物名不明）",
+      "area": "世田谷区野沢1丁目",
+      "station": "三軒茶屋駅徒歩15分",
+      "rooms": [
+        {
+          "id": "nozawa-1chome-1f",
+          "room": "1階",
+          "layout": "2DK",
+          "size": 42.96,
+          "rent": 14.2,
+          "fee": 0.3,
+          "total": 14.5,
+          "kamata_min": "約50〜55分",
+          "status": "予備",
+          "change": "新規 12/02",
+          "expiry": null,
+          "source": "エイブル",
+          "url": "https://www.able.co.jp/tokyo/ensen/102045050/list/2k/",
+          "note": "バス・トイレ別のみ確認、独立洗面台・ウォシュレット・ガス・二人入居・借家種別・入居時期未確認。築49年・木造",
+          "built": 1977
+        }
+      ]
+    },
+    {
+      "name": "東六郷（建物名不明）",
+      "area": "大田区東六郷",
+      "station": "六郷土手駅",
+      "rooms": [
+        {
+          "id": "higashi-rokugo-3f",
+          "room": "3階",
+          "layout": "2LDK",
+          "size": 45.0,
+          "rent": 10.5,
+          "fee": 0.3,
+          "total": 10.8,
+          "kamata_min": "約20分",
+          "status": "予備",
+          "change": "新規 12/02",
+          "expiry": null,
+          "source": "エイブル",
+          "url": "https://www.able.co.jp/tokyo/ensen/102037022/list/2ldk/",
+          "note": "設備・築年・二人入居・借家種別・入居時期未確認"
+        }
+      ]
+    },
+    {
+      "name": "東蒲田2丁目（建物名不明）",
+      "area": "大田区東蒲田2丁目",
+      "station": "京急蒲田駅徒歩5分",
+      "rooms": [
+        {
+          "id": "higashi-kamata-2chome-3f",
+          "room": "3階",
+          "layout": "2DK",
+          "size": 43.7,
+          "rent": 15.0,
+          "fee": 0.0,
+          "total": 15.0,
+          "kamata_min": "約20分",
+          "status": "予備",
+          "change": "新規 12/02",
+          "expiry": null,
+          "source": "エイブル",
+          "url": "https://www.able.co.jp/kanagawa/ensen/102037022/list/2k/?p=3&o&i=1",
+          "note": "設備・築年・二人入居・借家種別・入居時期未確認"
         }
       ]
     }
