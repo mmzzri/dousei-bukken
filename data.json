@@ -3478,31 +3478,6 @@
    ]
   },
   {
-   "name": "ハウスウイング",
-   "area": "杉並区和泉",
-   "station": "方南町駅徒歩11分",
-   "rooms": [
-    {
-     "id": "house-wing",
-     "room": "2F",
-     "layout": "2LDK",
-     "size": 70.0,
-     "rent": 14.5,
-     "fee": 0,
-     "total": 14.5,
-     "kamata_min": "約50分",
-     "status": "全条件クリア",
-     "change": null,
-     "expiry": null,
-     "source": "なみなみ不動産（DM）",
-     "url": "https://suumo.jp/chintai/bc_100539619260/",
-     "note": "ガス・独立洗面台・温水洗浄便座・2人入居可・普通借家2年確認済み。LDK12帖＋洋室7.5帖×2",
-     "built": 1995,
-     "storage": "収納3か所"
-    }
-   ]
-  },
-  {
    "name": "ヒルトップマンション",
    "area": "杉並区本天沼",
    "station": "荻窪駅徒歩17分",
