@@ -273,31 +273,6 @@
    ]
   },
   {
-   "name": "大田区多摩川2丁目住宅",
-   "area": "大田区多摩川2丁目",
-   "station": "矢口渡駅徒歩10分",
-   "rooms": [
-    {
-     "id": "tamagawa-2chome-jutaku",
-     "room": "",
-     "layout": "2DK",
-     "size": 46.37,
-     "rent": 14.0,
-     "fee": 0.0,
-     "total": 14.0,
-     "kamata_min": "約20分",
-     "status": "要問合せ",
-     "change": null,
-     "expiry": "2026-12-05",
-     "source": "DaVinci",
-     "url": "https://forent.7771.co.jp/detail.asp?w_no=7708",
-     "note": "洗面台・温水洗浄便座・3口以上ガスコンロ・バス・トイレ別・契約期間2年確認済み、独立洗面台の「独立」・借家種別未確認。情報公開日2026/11/28。外干し可（バルコニーあり）",
-     "built": 1990,
-     "storage": "クローゼット・収納スペース"
-    }
-   ]
-  },
-  {
    "name": "東矢口3丁目（建物名不明）",
    "area": "大田区東矢口3丁目",
    "station": "蓮沼駅徒歩5分",
