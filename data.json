@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "buildings": [
   {
    "name": "ドミール田園調布",
@@ -171,7 +171,8 @@
      "source": "SUUMO",
      "url": "https://suumo.jp/chintai/jnc_000110681626/",
      "note": "ガスコンロ対応・普通借家2年。蒲田まで少し長め",
-     "built": 1989
+     "built": 1989,
+     "storage": "シューズボックス"
     }
    ]
   },
@@ -215,7 +216,7 @@
      "total": 12.0,
      "kamata_min": null,
      "status": "全条件クリア",
-     "change": "情報更新",
+     "change": null,
      "expiry": null,
      "source": "SUUMO",
      "url": "https://suumo.jp/chintai/jnc_000109978866/",
@@ -418,7 +419,8 @@
      "source": "SUUMO",
      "url": "https://suumo.jp/chintai/bc_100525649014/",
      "note": "コンロ2口以上・普通借家2年あり、独立洗面台・ウォシュレット未確認、プロパンガス",
-     "built": 1990
+     "built": 1990,
+     "storage": "シューズボックス"
     },
     {
      "id": "claire-shinkawasaki-2f",
@@ -455,38 +457,13 @@
      "total": 11.7,
      "kamata_min": "約50分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": "2026-12-07",
      "source": "HOME'S",
      "url": "https://www.homes.co.jp/chintai/room/c609948d5e6fe01736a5440b802df5f2bd4d43b9/",
      "note": "独立洗面台・ウォシュレット・普通契約2年あり、コンロ種別・口数未確認",
      "built": 2008,
      "storage": "全居室収納・クローゼット"
-    }
-   ]
-  },
-  {
-   "name": "パークサイドビル",
-   "area": "川崎市幸区古市場",
-   "station": "鹿島田駅徒歩9分",
-   "rooms": [
-    {
-     "id": "parkside-bldg-4f",
-     "room": "4階",
-     "layout": "2DK",
-     "size": 46.74,
-     "rent": 7.7,
-     "fee": 0.3,
-     "total": 8.0,
-     "kamata_min": "約20〜25分",
-     "status": "要問合せ",
-     "change": "情報更新",
-     "expiry": "2026-12-11",
-     "source": "HOME'S",
-     "url": "https://www.homes.co.jp/chintai/room/f564b35f0e15e79c2b3b36adee8ef11cce41732d/",
-     "note": "ウォシュレット・独立洗面台あり、ガスコンロ・契約形態未確認",
-     "built": 1987,
-     "storage": "シューズボックス"
     }
    ]
   },
@@ -652,7 +629,7 @@
      "total": 10.0,
      "kamata_min": "約45〜50分",
      "status": "要問合せ",
-     "change": null,
+     "change": "情報更新",
      "expiry": "2026-12-06",
      "source": "HOME'S",
      "url": "https://www.homes.co.jp/chintai/b-01432080083727/",
@@ -677,7 +654,7 @@
      "total": 9.2,
      "kamata_min": "約55〜60分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": "2026-12-11",
      "source": "HOME'S",
      "url": "https://www.homes.co.jp/chintai/b-01432080083621/",
@@ -770,7 +747,7 @@
      "total": 11.6,
      "kamata_min": "約55〜60分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": "2026-12-05",
      "source": "goo",
      "url": "https://house.goo.ne.jp/rent/ap/detail/4/14136/1456540069886/145654/x41456540069886.html",
@@ -1473,7 +1450,7 @@
      "total": 14.0,
      "kamata_min": "約30〜35分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": "2026-12-11",
      "source": "スモッカ",
      "url": "https://smocca.jp/bukken/detail/z_2_e3b1533dc72894720adffe28657edf1b",
@@ -1522,7 +1499,7 @@
      "total": 11.8,
      "kamata_min": "約15〜20分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": null,
      "source": "ニフティ",
      "url": "https://myhome.nifty.com/rent/tokyo/keikyukamata_st/?r3=22",
@@ -2104,7 +2081,8 @@
      "expiry": "2026-12-11",
      "source": "ニフティ",
      "url": "https://myhome.nifty.com/rent/tokyo/shinagawaku_ct/detail_fa7d7fe3b94937feb30cbe836addb611/",
-     "note": "洗面所独立・コンロ2口以上・ガスコンロ対応・都市ガス・普通借家2年確認済み、ウォシュレットはニフティ詳細では未確認（goo/SUUMOでは温水洗浄便座ありの表示）。2DK確認。合計ちょうど14.0万円"
+     "note": "洗面所独立・コンロ2口以上・ガスコンロ対応・都市ガス・普通借家2年確認済み、ウォシュレットはニフティ詳細では未確認（goo/SUUMOでは温水洗浄便座ありの表示）。2DK確認。合計ちょうど14.0万円",
+     "storage": "ロフト付き"
     }
    ]
   },
@@ -2292,7 +2270,7 @@
      "total": 10.8,
      "kamata_min": "約50〜55分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": null,
      "source": "ニフティ",
      "url": "https://myhome.nifty.com/rent/tokyo/setagayaku_ct/5/?r3=22",
@@ -2316,7 +2294,7 @@
      "total": 11.5,
      "kamata_min": "約50分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": null,
      "source": "ニフティ",
      "url": "https://myhome.nifty.com/rent/tokyo/setagayaku_ct/5/?r3=22",
@@ -2388,7 +2366,7 @@
      "total": 11.0,
      "kamata_min": "約50〜55分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": null,
      "source": "ニフティ",
      "url": "https://myhome.nifty.com/rent/tokyo/setagayaku_ct/5/?r3=22",
@@ -2461,7 +2439,7 @@
      "total": 11.5,
      "kamata_min": "約40分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": "2026-12-18",
      "source": "AIホームズくん（HOME'S）",
      "url": "https://www.homes.co.jp/chintai/room/92ca24c8ecc7d949bdf297a89f76a86b94dd60e6/",
@@ -2486,7 +2464,7 @@
      "total": 12.5,
      "kamata_min": "約45〜50分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": "2026-12-15",
      "source": "AIホームズくん（HOME'S）",
      "url": "https://www.homes.co.jp/chintai/b-1510040000231/",
@@ -2511,7 +2489,7 @@
      "total": 12.8,
      "kamata_min": "約40〜45分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": "2026-12-14",
      "source": "AIホームズくん（HOME'S）",
      "url": "https://www.homes.co.jp/chintai/b-1055040009841/",
@@ -2632,7 +2610,7 @@
      "total": 11.0,
      "kamata_min": "約30〜35分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": "2026-12-07",
      "source": "ニフティ",
      "url": "https://myhome.nifty.com/rent/tokyo/shinagawaku_ct/?r3=22",
@@ -2706,7 +2684,7 @@
      "total": 9.9,
      "kamata_min": "約35〜40分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": null,
      "source": "ニフティ",
      "url": "https://myhome.nifty.com/rent/tokyo/otaku_ct/?r3=22",
@@ -2723,7 +2701,7 @@
      "total": 9.9,
      "kamata_min": "約35〜40分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": null,
      "source": "ニフティ",
      "url": "https://myhome.nifty.com/rent/tokyo/otaku_ct/?r3=22",
@@ -2747,7 +2725,7 @@
      "total": 9.2,
      "kamata_min": "約25〜30分",
      "status": "予備",
-     "change": "情報更新",
+     "change": null,
      "expiry": null,
      "source": "ニフティ",
      "url": "https://myhome.nifty.com/rent/tokyo/otaku_ct/?r3=22",
@@ -2886,7 +2864,7 @@
      "total": 13.5,
      "kamata_min": "約45〜50分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": "2026-12-12",
      "source": "AIホームズくん（HOME'S）",
      "url": "https://www.homes.co.jp/chintai/b-1223670064185/",
@@ -3071,7 +3049,7 @@
      "total": 10.6,
      "kamata_min": "約45〜50分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": "2026-12-07",
      "source": "AIホームズくん（HOME'S）",
      "url": "https://www.homes.co.jp/chintai/b-1193650024068",
@@ -3096,7 +3074,7 @@
      "total": 11.4,
      "kamata_min": "約35〜40分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": "2026-12-16",
      "source": "AIホームズくん（HOME'S）",
      "url": "https://www.homes.co.jp/chintai/b-37010580394753",
@@ -3168,7 +3146,7 @@
      "total": 13.51,
      "kamata_min": "約35〜40分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": "2026-12-10",
      "source": "AIホームズくん（HOME’S）",
      "url": "https://www.homes.co.jp/chintai/b-1432080084296/",
@@ -3211,7 +3189,7 @@
      "total": 12.36,
      "kamata_min": "約45〜50分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": "2026-12-11",
      "source": "HOME'S",
      "url": "https://www.homes.co.jp/chintai/b-1151160084446/",
@@ -3254,7 +3232,7 @@
      "total": 13.5,
      "kamata_min": "約55〜60分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": "2026-12-07",
      "source": "AIホームズくん（HOME’S）",
      "url": "https://www.homes.co.jp/chintai/b-1193650024069/",
@@ -3564,7 +3542,7 @@
      "total": 14.3,
      "kamata_min": "約20〜25分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": null,
      "source": "goo",
      "url": "https://house.goo.ne.jp/sp/chintai/detail/0/1151250729/00102957/x01151250729.html",
@@ -3638,7 +3616,7 @@
      "total": 12.7,
      "kamata_min": "約35〜45分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": "2026-12-08",
      "source": "AIホームズくん（HOME’S）",
      "url": "https://www.homes.co.jp/chintai/b-1500860000773/",
@@ -3663,7 +3641,7 @@
      "total": 9.6,
      "kamata_min": "約55〜60分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": "2026-12-17",
      "source": "AIホームズくん（HOME’S）",
      "url": "https://www.homes.co.jp/chintai/b-1009110040729/",
@@ -3688,7 +3666,7 @@
      "total": 9.7,
      "kamata_min": "約45〜50分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": "2026-12-16",
      "source": "AIホームズくん（HOME’S）",
      "url": "https://www.homes.co.jp/chintai/b-1238910000343/",
@@ -3717,7 +3695,8 @@
      "expiry": null,
      "source": "Instagram（なみなみ不動産）",
      "url": "https://www.instagram.com/p/Dgegas_n4NS/",
-     "note": "設備・借家種別・管理費・二人入居可否未確認。オーナーは建築会社で内装が綺麗とのこと。投稿2026-12-02、募集中と明記"
+     "note": "設備・借家種別・管理費・二人入居可否未確認。オーナーは建築会社で内装が綺麗とのこと。投稿2026-12-02、募集中と明記",
+     "storage": "作り付け収納（投稿画像の説明より）"
     }
    ]
   },
@@ -3736,7 +3715,7 @@
      "total": 14.8,
      "kamata_min": "徒歩約11分",
      "status": "要問合せ",
-     "change": "新規 12/04",
+     "change": null,
      "expiry": null,
      "source": "SUUMO",
      "url": "https://house.goo.ne.jp/rent/ap/detail/1/13111/030H100539501287/174334001/x1030H100539501287.html",
@@ -3761,7 +3740,7 @@
      "total": 14.3,
      "kamata_min": "徒歩約5分",
      "status": "要問合せ",
-     "change": "新規 12/04",
+     "change": null,
      "expiry": null,
      "source": "アットホーム",
      "url": "https://house.goo.ne.jp/rent/ap/detail/0/13111/1175046836/00271020/x01175046836_pr.html",
@@ -3785,36 +3764,12 @@
      "total": 12.6,
      "kamata_min": "徒歩約10分",
      "status": "要問合せ",
-     "change": "新規 12/04",
+     "change": null,
      "expiry": null,
      "source": "ニフティ",
      "url": "https://myhome.nifty.com/rent/tokyo/kojiya_st/?r3=21",
      "note": "洗面所独立・二人暮らし可確認済み、ウォシュレット・ガス口数・借家種別未確認。SRC・9階建",
      "built": 1997
-    }
-   ]
-  },
-  {
-   "name": "田中ビル",
-   "area": "川崎市川崎区出来野",
-   "station": "大師橋駅徒歩5分",
-   "rooms": [
-    {
-     "id": "tanaka-bldg-302",
-     "room": "302号室",
-     "layout": "2DK",
-     "size": 47.12,
-     "rent": 8.2,
-     "fee": 0.7,
-     "total": 8.9,
-     "kamata_min": "約25〜30分",
-     "status": "要問合せ",
-     "change": "新規 12/04",
-     "expiry": null,
-     "source": "AIホームズくん（HOME'S）",
-     "url": "https://www.homes.co.jp/chintai/b-56030423991/",
-     "note": "洗面所独立・温水洗浄便座・コンロ3口・都市ガス・二人入居可確認済み、契約形態の記載なし（契約期間2年・更新料は新賃料1ヶ月分）。AIホームズくん2026-12-04提案",
-     "built": 1985
     }
    ]
   },
@@ -3833,12 +3788,13 @@
      "total": 9.0,
      "kamata_min": "約45〜50分",
      "status": "要問合せ",
-     "change": "新規 12/04",
+     "change": null,
      "expiry": null,
      "source": "AIホームズくん（HOME'S）",
      "url": "https://www.homes.co.jp/chintai/b-1150860001493/",
      "note": "洗面所独立・温水洗浄便座・コンロ2口・二人入居可確認済み、契約形態の記載なし（契約期間2年）。AIホームズくん2026-12-04提案",
-     "built": 1992
+     "built": 1992,
+     "storage": "全居室収納、クローゼット、シューズボックス"
     }
    ]
   },
@@ -3857,11 +3813,59 @@
      "total": 13.0,
      "kamata_min": "約50〜55分",
      "status": "要問合せ",
-     "change": "新規 12/04",
+     "change": null,
      "expiry": null,
      "source": "Instagram（なみなみ不動産）",
      "url": "https://www.instagram.com/p/DghgNeSH1Nq/",
      "note": "なみなみ不動産 物件No.043『ふすまラブ』（投稿2026-12-04）。襖で間取りを変えられる3DK。管理費の記載なし。独立洗面台・ウォシュレット・ガス口数・借家種別・二人入居可否未確認"
+    }
+   ]
+  },
+  {
+   "name": "ルミーナＡ",
+   "area": "川崎市宮前区馬絹4丁目",
+   "station": "宮崎台駅徒歩18分",
+   "rooms": [
+    {
+     "id": "lumina-a-102",
+     "room": "102号室",
+     "layout": "2DK",
+     "size": 40.05,
+     "rent": 7.5,
+     "fee": 0.4,
+     "total": 7.9,
+     "kamata_min": "約55〜60分",
+     "status": "要問合せ",
+     "change": "新規 12/05",
+     "expiry": null,
+     "source": "AIホームズくん（HOME'S）",
+     "url": "https://www.homes.co.jp/chintai/b-1044320032487/",
+     "note": "洗面所独立・温水洗浄便座・コンロ2口・二人入居可確認済み、契約形態の記載なし（契約期間2年）。AIホームズくん2026-12-05提案。蒲田までの所要は未確認のため目安",
+     "built": 1999
+    }
+   ]
+  },
+  {
+   "name": "名古屋ハイツ",
+   "area": "川崎市宮前区馬絹1丁目",
+   "station": "宮前平駅徒歩12分",
+   "rooms": [
+    {
+     "id": "nagoya-heights-201",
+     "room": "201号室",
+     "layout": "3DK",
+     "size": 51.84,
+     "rent": 8.2,
+     "fee": 0,
+     "total": 8.2,
+     "kamata_min": "約50〜55分",
+     "status": "要問合せ",
+     "change": "新規 12/05",
+     "expiry": null,
+     "source": "AIホームズくん（HOME'S）",
+     "url": "https://www.homes.co.jp/chintai/b-1180700689268/",
+     "note": "洗面所独立・温水洗浄便座・コンロ3口・二人入居可確認済み、管理費・契約形態の記載なし（契約期間2年）。AIホームズくん2026-12-05提案。蒲田までの所要は未確認のため目安",
+     "built": 1981
     }
    ]
   }
