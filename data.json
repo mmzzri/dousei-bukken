@@ -273,31 +273,6 @@
    ]
   },
   {
-   "name": "東矢口3丁目（建物名不明）",
-   "area": "大田区東矢口3丁目",
-   "station": "蓮沼駅徒歩5分",
-   "rooms": [
-    {
-     "id": "higashiyaguchi-3-5f",
-     "room": "5階",
-     "layout": "2LDK",
-     "size": 46.3,
-     "rent": 12.0,
-     "fee": 0.0,
-     "total": 12.0,
-     "kamata_min": "約15分",
-     "status": "要問合せ",
-     "change": null,
-     "expiry": null,
-     "source": "goo",
-     "url": "https://house.ocn.ne.jp/sp/chintai/special/1042/area_tokyo/13111/046.html",
-     "note": "建物名未特定。バス・トイレ別のみ確認、独立洗面台・ウォシュレット・ガス口数・契約形態未確認。築41年7ヶ月・最上階角部屋。外干し未確認",
-     "built": 1985,
-     "storage": "収納スペース"
-    }
-   ]
-  },
-  {
    "name": "萩中戸建",
    "area": "大田区萩中2丁目",
    "station": "糀谷駅徒歩5分",
