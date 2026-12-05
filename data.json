@@ -2,32 +2,6 @@
  "updated": "2026-12-05",
  "buildings": [
   {
-   "name": "ドミール田園調布",
-   "area": "大田区田園調布",
-   "station": "多摩川駅徒歩6分",
-   "rooms": [
-    {
-     "id": "domile-den-enchofu",
-     "floorplan": "floorplans/domile-den-enchofu.jpg",
-     "room": "",
-     "layout": "2DK",
-     "size": 43.06,
-     "rent": 13.0,
-     "fee": 0.4,
-     "total": 13.4,
-     "kamata_min": "約11分",
-     "status": "全条件クリア",
-     "change": null,
-     "expiry": null,
-     "source": "SUUMO",
-     "url": "https://suumo.jp/chintai/jnc_000110737380/",
-     "note": "ガス2口・独立洗面台・ウォシュレット・普通借家2年確認済み。外干し可（バルコニーあり）2020年5月にキッチン・トイレ・洗面・給湯器を交換済み。",
-     "built": 1995,
-     "storage": "クロゼット・床下収納・玄関収納"
-    }
-   ]
-  },
-  {
    "name": "エルベ久が原",
    "area": "大田区南久が原",
    "station": "久が原駅徒歩3分",
