@@ -70,6 +70,9 @@ TEMPLATE = r"""<!DOCTYPE html>
   .room.rejected{opacity:.55}
   .b-reject{background:#FDECEA;color:var(--danger)}
   .srclink{display:inline-block;margin-top:4px;font-size:12.5px;color:var(--room);text-decoration:none;border:1px solid var(--roombg);padding:4px 10px;border-radius:8px;background:#F5F8FF}
+  .floorplan{margin-top:8px}
+  .floorplan img{display:block;width:100%;max-width:340px;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+  .floorplan .fpcap{font-size:11.5px;color:var(--sub);margin-top:3px}
   .empty{color:var(--sub);text-align:center;padding:30px 0;font-size:14px}
   footer{color:var(--sub);font-size:12px;text-align:center;margin-top:28px;line-height:1.8}
 </style>
@@ -260,6 +263,7 @@ function renderList(){
         <div class="facts">${r.kamata_min ? "蒲田まで" + r.kamata_min : ""} ${expiryHTML(r)}</div>
         ${r.note ? `<div class="note">${r.note}</div>` : ""}
         ${r.url ? `<a class="srclink" href="${r.url}" target="_blank" rel="noopener">掲載ページを見る（${r.source || "リンク"}）</a>` : ""}
+        ${r.floorplan ? `<div class="floorplan"><a href="${r.floorplan}" target="_blank" rel="noopener"><img src="${r.floorplan}" alt="間取り図" loading="lazy"></a><div class="fpcap">間取り図（タップで拡大）</div></div>` : ""}
       </div>`;
     }
     html += `</section>`;
