@@ -710,29 +710,6 @@
      "storage": "作り付け収納（投稿画像の説明より）"
     }
    ]
-  },
-  {
-   "name": "浜田山3丁目3DK",
-   "area": "杉並区浜田山3丁目",
-   "station": "浜田山駅徒歩3分",
-   "rooms": [
-    {
-     "id": "hamadayama-3-3dk",
-     "room": "",
-     "layout": "3DK",
-     "size": 50.0,
-     "rent": 13.0,
-     "fee": null,
-     "total": 13.0,
-     "kamata_min": "約50〜55分",
-     "status": "要問合せ",
-     "change": null,
-     "expiry": null,
-     "source": "Instagram（なみなみ不動産）",
-     "url": "https://www.instagram.com/p/DghgNeSH1Nq/",
-     "note": "なみなみ不動産 物件No.043『ふすまラブ』（投稿2026-12-04）。襖で間取りを変えられる3DK。管理費の記載なし。独立洗面台・ウォシュレット・ガス口数・借家種別・二人入居可否未確認。外干し未確認"
-    }
-   ]
   }
  ]
 }
