@@ -591,25 +591,6 @@
      "storage": "クローゼット・収納スペース"
     },
     {
-     "id": "cherry-heim-3-2ldk",
-     "floorplan": "floorplans/cherry-heim-3-2ldk.jpg",
-     "room": "2階（2LDK）",
-     "layout": "2LDK",
-     "size": 48.6,
-     "rent": 15.0,
-     "fee": 0.0,
-     "total": 15.0,
-     "kamata_min": "約20〜25分",
-     "status": "要問合せ",
-     "change": null,
-     "expiry": null,
-     "source": "goo",
-     "url": "https://house.goo.ne.jp/rent/ap/detail/1/13111/030H100538765482/071816120/x1030H100538765482.html",
-     "note": "入居2027年1月下旬。洗面所独立・都市ガス・ガスコンロ可・収納スペース・普通借家2年確認済み、ウォシュレット未確認。外干し可（バルコニーあり）",
-     "built": 1996,
-     "storage": "収納スペース"
-    },
-    {
      "id": "cherry-heim-3-2ldk-52",
      "floorplan": "floorplans/cherry-heim-3-2ldk-52.jpg",
      "room": "2階",
