@@ -127,30 +127,6 @@
    ]
   },
   {
-   "name": "ガーデンヒルズ壱番館",
-   "area": "大田区上池台",
-   "station": "西馬込駅徒歩12分",
-   "rooms": [
-    {
-     "id": "garden-hills-ichibankan-303",
-     "room": "303号室",
-     "layout": "2DK",
-     "size": 40.5,
-     "rent": 11.7,
-     "fee": 1.0,
-     "total": 12.7,
-     "kamata_min": "約35〜40分",
-     "status": "要問合せ",
-     "change": null,
-     "expiry": null,
-     "source": "エイブル",
-     "url": "https://suumo.jp/chintai/jnc_000111276597/",
-     "note": "バス・トイレ別のみ確認、その他設備・契約未確認。築33年。情報登録日2026/11/20。外干し未確認",
-     "built": 1993
-    }
-   ]
-  },
-  {
    "name": "コーポハラブン",
    "area": "大田区下丸子2丁目",
    "station": "武蔵新田駅徒歩8分",
