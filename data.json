@@ -54,30 +54,6 @@
    ]
   },
   {
-   "name": "矢口ブラウンハイツ",
-   "area": "大田区矢口",
-   "station": "武蔵新田駅徒歩2分",
-   "rooms": [
-    {
-     "id": "yaguchi-brown-heights-502",
-     "room": "502号室",
-     "layout": "2DK",
-     "size": 40.0,
-     "rent": 13.3,
-     "fee": 0.5,
-     "total": 13.8,
-     "kamata_min": "約15分",
-     "status": "要問合せ",
-     "change": "情報更新",
-     "expiry": "2026-12-11",
-     "source": "HOME'S",
-     "url": "https://www.homes.co.jp/chintai/room/83e48214e720d609e2444673e34d5305c0199a26/",
-     "note": "ウォシュレットあり。HOME'S設備欄に洗面台の記載なし（独立洗面台はなさそう、要問合せ）。ガスコンロ・契約形態未確認。外干し未確認",
-     "built": 1989
-    }
-   ]
-  },
-  {
    "name": "クレッセントハイム",
    "area": "大田区東矢口",
    "station": "矢口渡駅徒歩4分",
