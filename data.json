@@ -396,30 +396,6 @@
    ]
   },
   {
-   "name": "ホワイトパレス田園調布",
-   "area": "世田谷区玉堤1丁目",
-   "station": "田園調布駅徒歩15分",
-   "rooms": [
-    {
-     "id": "white-palace-denenchofu-2f",
-     "room": "2階",
-     "layout": "2DK",
-     "size": 41.0,
-     "rent": 12.0,
-     "fee": 0.0,
-     "total": 12.0,
-     "kamata_min": "約40〜45分",
-     "status": "要問合せ",
-     "change": null,
-     "expiry": null,
-     "source": "ニフティ",
-     "url": "https://myhome.nifty.com/rent/tokyo/setagayaku_ct/5/?r3=22",
-     "note": "バス・トイレ別確認済み、独立洗面台・ウォシュレット・コンロ口数・借家種別未確認。最寄り駅まで徒歩15分と遠め。外干し未確認",
-     "built": 1988
-    }
-   ]
-  },
-  {
    "name": "豊玉ハイツ",
    "area": "杉並区宮前5丁目13-12",
    "station": "久我山駅徒歩10分",
