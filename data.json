@@ -249,31 +249,6 @@
    ]
   },
   {
-   "name": "キクセイレジデンス",
-   "area": "大田区大森中2丁目",
-   "station": "梅屋敷駅徒歩4分",
-   "rooms": [
-    {
-     "id": "kikusei-residence-2f",
-     "room": "2階",
-     "layout": "2DK",
-     "size": 41.04,
-     "rent": 11.5,
-     "fee": 0.3,
-     "total": 11.8,
-     "kamata_min": "約15〜20分",
-     "status": "要問合せ",
-     "change": null,
-     "expiry": null,
-     "source": "ニフティ",
-     "url": "https://house.goo.ne.jp/rent/ap/detail/1/13111/030H100538620437/151794004/x1030H100538620437.html",
-     "note": "ガスコンロ3口・洗面所独立・温水洗浄便座・都市ガス確認済み（HOME'S 12/4更新）。二人入居可・契約形態未確認。築39年・RC造。201号室。リフォーム物件、南向き角部屋。外干し未確認",
-     "built": 1987,
-     "storage": "クローゼット・シューズボックス"
-    }
-   ]
-  },
-  {
    "name": "エステートハネダ",
    "area": "大田区羽田4丁目",
    "station": "穴守稲荷駅徒歩4分",
