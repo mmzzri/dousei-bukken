@@ -644,7 +644,7 @@
    "rooms": [
     {
      "id": "chateau-tezuka-4f-4473",
-     "room": "4階",
+     "room": "406号室",
      "layout": "2DK",
      "size": 44.73,
      "rent": 13.8,
@@ -654,8 +654,8 @@
      "status": "要問合せ",
      "change": null,
      "expiry": null,
-     "source": "goo",
-     "url": "https://house.goo.ne.jp/sp/chintai/detail/0/1151250729/00102957/x01151250729.html",
+     "source": "SUUMO",
+     "url": "https://suumo.jp/chintai/bc_100533163980/",
      "note": "二人入居可・温水洗浄便座・洗面所独立・都市ガス・コンロ3口以上確認済み。借家種別未確認。入居2026年12月下旬。最上階角部屋。外干し可（バルコニーあり）",
      "built": 1995,
      "storage": "収納スペース・シューズボックス"
