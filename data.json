@@ -510,7 +510,7 @@
      "kamata_min": "約45〜50分",
      "status": "要問合せ",
      "change": "情報更新",
-     "expiry": "2026-12-10",
+     "expiry": "2026-12-12",
      "source": "AIホームズくん（HOME'S）",
      "url": "https://www.homes.co.jp/chintai/b-55010082804/",
      "note": "独立洗面台・温水洗浄便座・2口コンロ確認済み、契約形態未確認。即入居可。外干し可（バルコニーあり）",
@@ -677,8 +677,8 @@
      "total": 9.6,
      "kamata_min": "約55〜60分",
      "status": "要問合せ",
-     "change": null,
-     "expiry": "2026-12-17",
+     "change": "情報更新",
+     "expiry": "2026-12-20",
      "source": "AIホームズくん（HOME’S）",
      "url": "https://www.homes.co.jp/chintai/b-1009110040729/",
      "note": "洗面所独立・温水洗浄便座・コンロ3口・二人入居可確認済み、契約形態の記載なし。プロパンガス。即入居可。外干し未確認",
@@ -708,6 +708,175 @@
      "url": "https://www.instagram.com/p/Dgegas_n4NS/",
      "note": "設備・借家種別・管理費・二人入居可否未確認。オーナーは建築会社で内装が綺麗とのこと。投稿2026-12-02、募集中と明記。外干し未確認",
      "storage": "作り付け収納（投稿画像の説明より）"
+    }
+   ]
+  },
+  {
+   "name": "サンテラス藤",
+   "area": "大田区東糀谷1丁目",
+   "station": "大鳥居駅徒歩9分",
+   "rooms": [
+    {
+     "id": "santerrace-fuji-4f",
+     "room": "4階",
+     "layout": "2DK",
+     "size": 43.7,
+     "rent": 13.3,
+     "fee": 0.5,
+     "total": 13.8,
+     "kamata_min": "約25〜30分",
+     "status": "全条件クリア",
+     "change": "新規 12/06",
+     "expiry": null,
+     "source": "SUUMO",
+     "url": "https://suumo.jp/chintai/jnc_000111562794/",
+     "note": "独立洗面台・温水洗浄便座・2口コンロ・二人入居可・普通借家2年確認済み。即入居可。外干し可（バルコニーあり）",
+     "built": 1984
+    }
+   ]
+  },
+  {
+   "name": "モアグリーン玉堤",
+   "area": "世田谷区玉堤1丁目",
+   "station": "多摩川駅徒歩20分",
+   "rooms": [
+    {
+     "id": "more-green-tamazutsumi-303",
+     "room": "303号室",
+     "layout": "2DK",
+     "size": 44.55,
+     "rent": 11.0,
+     "fee": 0.0,
+     "total": 11.0,
+     "kamata_min": "約35〜40分",
+     "status": "要問合せ",
+     "change": "新規 12/06",
+     "expiry": null,
+     "source": "SUUMO",
+     "url": "https://suumo.jp/chintai/jnc_000111428653/",
+     "note": "独立洗面台・温水洗浄便座・ガスコンロ対応・二人入居可・普通借家2年確認済み、コンロ口数は明記なし（検索条件では2口以上に合致）。駅徒歩20分と遠め。外干し可（バルコニーあり）",
+     "built": 1988
+    }
+   ]
+  },
+  {
+   "name": "コーポ山石",
+   "area": "品川区西中延1丁目",
+   "station": "荏原中延駅徒歩8分",
+   "rooms": [
+    {
+     "id": "corpo-yamaishi-201",
+     "room": "201号室",
+     "layout": "2DK",
+     "size": 40.0,
+     "rent": 14.5,
+     "fee": 0.0,
+     "total": 14.5,
+     "kamata_min": "約30〜35分",
+     "status": "要問合せ",
+     "change": "新規 12/06",
+     "expiry": null,
+     "source": "SUUMO",
+     "url": "https://suumo.jp/chintai/jnc_000109289518/",
+     "note": "リノベーション工事済み。独立洗面台・温水洗浄便座・システムキッチン・普通借家2年確認済み、コンロ口数・二人入居可は明記なし。敷金・礼金各1ヶ月、敷引あり。外干し可（バルコニーあり）",
+     "built": 1984
+    }
+   ]
+  },
+  {
+   "name": "泉コープ西",
+   "area": "葛飾区亀有",
+   "station": "亀有駅徒歩3分",
+   "rooms": [
+    {
+     "id": "izumi-corp-nishi-1002",
+     "room": "1002号室",
+     "layout": "3DK",
+     "size": 51.8,
+     "rent": 11.8,
+     "fee": 0.5,
+     "total": 12.3,
+     "kamata_min": "約55〜65分",
+     "status": "要問合せ",
+     "change": "新規 12/06",
+     "expiry": null,
+     "source": "HOME'S",
+     "url": "https://www.homes.co.jp/chintai/room/a8c2dd899da24844ac20e28d971347b4c00315aa/",
+     "note": "独立洗面台・ガスコンロ2口・都市ガス・二人入居可・契約期間2年確認済み、温水洗浄便座の記載なし（後付け可否未確認）・契約形態未確認。即入居可。外干し可（バルコニーあり）",
+     "built": 1982
+    }
+   ]
+  },
+  {
+   "name": "ウエルストーン",
+   "area": "世田谷区大蔵5丁目1-22",
+   "station": "成城学園前駅徒歩22分",
+   "rooms": [
+    {
+     "id": "wellstone-202",
+     "room": "202号室",
+     "layout": "2DK",
+     "size": 47.0,
+     "rent": 8.8,
+     "fee": 0.2,
+     "total": 9.0,
+     "kamata_min": "約70〜75分",
+     "status": "要問合せ",
+     "change": "新規 12/06",
+     "expiry": null,
+     "source": "AIホームズくん（HOME'S）",
+     "url": "https://www.homes.co.jp/chintai/b-1231350023499/",
+     "note": "独立洗面台・温水洗浄便座・ガスコンロ2口・システムキッチン・二人入居可・契約期間2年確認済み、契約形態未確認。駅徒歩22分と遠め。入居2026年12月中旬。外干し可（バルコニーあり）",
+     "built": 1993,
+     "storage": "クローゼット・シューズボックス"
+    }
+   ]
+  },
+  {
+   "name": "関前5丁目の2LDK（すみっこ不動産No.124）",
+   "area": "武蔵野市関前5-1-12",
+   "station": "武蔵境駅",
+   "rooms": [
+    {
+     "id": "musashisakai-no124-2f",
+     "room": "2階",
+     "layout": "2LDK",
+     "size": 69.0,
+     "rent": 15.5,
+     "fee": 0.3,
+     "total": 15.8,
+     "kamata_min": "約70〜75分",
+     "status": "要問合せ",
+     "change": "新規 12/06",
+     "expiry": null,
+     "source": "Instagram（すみっこ不動産）",
+     "url": "https://www.instagram.com/p/Dgl95GVGNCC/",
+     "note": "鉄骨造・1992年築。独立洗面台・ウォシュレット・ガス口数・二人入居可否・外干しの可否は投稿から未確認。敷金・礼金各1ヶ月",
+     "built": 1992
+    }
+   ]
+  },
+  {
+   "name": "メゾン青葉",
+   "area": "世田谷区用賀2-10-6",
+   "station": "桜新町駅徒歩8分",
+   "rooms": [
+    {
+     "id": "maison-aoba-201",
+     "room": "",
+     "layout": "2DK",
+     "size": 42.0,
+     "rent": 12.9,
+     "fee": 0.2,
+     "total": 13.1,
+     "kamata_min": "約45〜50分",
+     "status": "要問合せ",
+     "change": "新規 12/06",
+     "expiry": null,
+     "source": "Instagram（コンニチハトーキョー）",
+     "url": "https://www.instagram.com/p/DgmcvCjI7H0/",
+     "note": "出窓・専用庭付き。二人入居可・普通借家2年・都市ガス確認済み、独立洗面台・ウォシュレット・コンロ口数は投稿から未確認。階数・部屋番号の表記に揺れあり（1F／201）。即入居可。外干しは専用庭あり（可否未確認）",
+     "built": 1988
     }
    ]
   }
