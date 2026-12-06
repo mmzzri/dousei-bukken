@@ -67,6 +67,14 @@
   .b-great{background:#FFF3D6;color:#8A6408}
   .b-okrate{background:var(--okbg);color:var(--ok)}
   .memo{width:100%;margin-top:8px;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:13px;font-family:inherit;line-height:1.6;background:#FFFDF8;resize:vertical;min-height:38px;color:var(--ink)}
+  .memolist{margin-top:8px;display:flex;flex-direction:column;gap:6px}
+  .memoitem{display:flex;gap:8px;align-items:flex-start;background:#FFFDF8;border:1px solid var(--line);border-radius:10px;padding:7px 10px}
+  .memotext{flex:1;font-size:13px;line-height:1.6;white-space:pre-wrap;word-break:break-word}
+  .memodate{flex:none;font-size:11px;color:var(--sub);padding-top:2px}
+  .memodel{flex:none;border:none;background:none;color:#CBC2B2;font-size:14px;cursor:pointer;padding:0 2px;line-height:1.4}
+  .memopost{display:flex;gap:6px;margin-top:8px}
+  .memoinput{flex:1;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:13px;font-family:inherit;line-height:1.5;background:#fff;resize:vertical;min-height:38px;color:var(--ink)}
+  .memobtn{flex:none;border:1px solid var(--ink);background:var(--ink);color:#fff;border-radius:10px;padding:0 16px;font-size:13px;font-weight:600;cursor:pointer}
   .srclink{display:inline-block;margin-top:4px;font-size:12.5px;color:var(--room);text-decoration:none;border:1px solid var(--roombg);padding:4px 10px;border-radius:8px;background:#F5F8FF}
   .floorplan{margin-top:8px}
   .floorplan img{display:block;width:100%;max-width:340px;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
@@ -80,7 +88,7 @@
   <header>
     <h1>同棲物件の候補リスト</h1>
     <div class="meta" id="summary"></div>
-    <div class="hint">各物件に「めちゃ良い／アリ／ナシ」の評価とメモを付けられます。どちらも二人の画面で共有されます。「ナシ」を付けた物件は一覧から隠れます（「なしも表示」を押すと戻せます）。</div>
+    <div class="hint">各物件に「めちゃ良い／アリ／ナシ」の評価を付けられます。メモは1つの物件に何個でも書けて、「投稿」ボタンで追加されます。評価もメモも二人の画面で共有されます。「ナシ」を付けた物件は一覧から隠れます（「なしも表示」を押すと戻せます）。</div>
   </header>
 
   <section class="changes" id="changes"></section>
@@ -119,10 +127,12 @@ const STAR_URL = DB_URL.includes("__STAR") ? null : DB_URL.replace(/\/$/,"") + "
 const REJECT_URL = DB_URL.includes("__STAR") ? null : DB_URL.replace(/\/$/,"") + "/rejects.json";
 const RATINGS_URL = DB_URL.includes("__STAR") ? null : DB_URL.replace(/\/$/,"") + "/ratings.json";
 const MEMOS_URL = DB_URL.includes("__STAR") ? null : DB_URL.replace(/\/$/,"") + "/memos.json";
+const MEMODEL_URL = DB_URL.includes("__STAR") ? null : DB_URL.replace(/\/$/,"") + "/memodel.json";
 const LS_KEY = "dousei-bukken-stars-v1";
 const LS_RKEY = "dousei-bukken-rejects-v1";
 const LS_RTKEY = "dousei-bukken-ratings-v1";
 const LS_MKEY = "dousei-bukken-memos-v1";
+const LS_MDKEY = "dousei-bukken-memodel-v1";
 
 let stars = {};
 try { stars = JSON.parse(localStorage.getItem(LS_KEY) || "{}") || {}; } catch(e){ stars = {}; }
@@ -130,8 +140,28 @@ let rejects = {};
 try { rejects = JSON.parse(localStorage.getItem(LS_RKEY) || "{}") || {}; } catch(e){ rejects = {}; }
 let ratings = {};
 try { ratings = JSON.parse(localStorage.getItem(LS_RTKEY) || "{}") || {}; } catch(e){ ratings = {}; }
+function normalizeMemos(obj){
+  const out = {};
+  if (!obj || typeof obj !== "object") return out;
+  for (const k of Object.keys(obj)){
+    const v = obj[k];
+    if (typeof v === "string"){ if (v) out[k] = [{id:"legacy-" + k, t:v, ts:0}]; }
+    else if (Array.isArray(v)) out[k] = v.filter(e => e && typeof e.t === "string" && e.id);
+  }
+  return out;
+}
 let memos = {};
-try { memos = JSON.parse(localStorage.getItem(LS_MKEY) || "{}") || {}; } catch(e){ memos = {}; }
+try { memos = normalizeMemos(JSON.parse(localStorage.getItem(LS_MKEY) || "{}") || {}); } catch(e){ memos = {}; }
+let memoDeleted = {};
+try { memoDeleted = JSON.parse(localStorage.getItem(LS_MDKEY) || "{}") || {}; } catch(e){ memoDeleted = {}; }
+function visibleMemos(id){
+  return (memos[id] || []).filter(e => !memoDeleted[e.id]).slice().sort((a, b) => (a.ts || 0) - (b.ts || 0));
+}
+function memoDate(ts){
+  if (!ts) return "";
+  const d = new Date(ts);
+  return (d.getMonth() + 1) + "/" + d.getDate() + " " + String(d.getHours()).padStart(2, "0") + ":" + String(d.getMinutes()).padStart(2, "0");
+}
 /* 旧★・旧✕から評価へ移行（★=めちゃ良い、✕=ナシ） */
 for (const k of Object.keys(stars)) if (!ratings[k]) ratings[k] = "great";
 for (const k of Object.keys(rejects)) ratings[k] = "no";
@@ -277,7 +307,11 @@ function renderList(){
           <button class="ratebtn ${rate === "ok" ? "on-ok" : ""}" data-rate="${r.id}" data-val="ok">アリ</button>
           <button class="ratebtn ${rate === "no" ? "on-no" : ""}" data-rate="${r.id}" data-val="no">ナシ</button>
         </div>
-        <textarea class="memo" data-memo="${r.id}" placeholder="メモを書く（二人で共有されます）">${escHtml(memos[r.id] || "")}</textarea>
+        <div class="memolist">${visibleMemos(r.id).map(e => `<div class="memoitem"><span class="memotext">${escHtml(e.t)}</span>${e.ts ? `<span class="memodate">${memoDate(e.ts)}</span>` : ""}<button class="memodel" data-memodel="${e.id}" aria-label="メモを削除">✕</button></div>`).join("")}</div>
+        <div class="memopost">
+          <textarea class="memoinput" data-memoinput="${r.id}" placeholder="メモを書く" rows="1"></textarea>
+          <button class="memobtn" data-memopost="${r.id}">投稿</button>
+        </div>
       </div>`;
     }
     html += `</section>`;
@@ -285,11 +319,8 @@ function renderList(){
   main.innerHTML = html;
   document.getElementById("empty").style.display = shown ? "none" : "block";
   main.querySelectorAll("[data-rate]").forEach(btn => btn.addEventListener("click", () => setRating(btn.dataset.rate, btn.dataset.val)));
-  main.querySelectorAll("[data-memo]").forEach(ta => ta.addEventListener("input", () => {
-    const v = ta.value;
-    if (v) memos[ta.dataset.memo] = v; else delete memos[ta.dataset.memo];
-    saveLocalMemos(); schedulePutMemos();
-  }));
+  main.querySelectorAll("[data-memopost]").forEach(btn => btn.addEventListener("click", () => postMemo(btn.dataset.memopost)));
+  main.querySelectorAll("[data-memodel]").forEach(btn => btn.addEventListener("click", () => deleteMemo(btn.dataset.memodel)));
   renderRanking();
 }
 
@@ -385,32 +416,67 @@ function setRating(id, val){
   renderList();
 }
 
-/* ===== メモの共有 ===== */
+/* ===== メモの共有（1物件に複数） ===== */
 function saveLocalMemos(){ try { localStorage.setItem(LS_MKEY, JSON.stringify(memos)); } catch(e){} }
+function saveLocalMemoDel(){ try { localStorage.setItem(LS_MDKEY, JSON.stringify(memoDeleted)); } catch(e){} }
 let putMemosTimer = null;
 function schedulePutMemos(){
   if (!MEMOS_URL) return;
   clearTimeout(putMemosTimer);
   putMemosTimer = setTimeout(() => {
     fetch(MEMOS_URL, { method:"PUT", headers:{"Content-Type":"application/json"}, body: JSON.stringify(memos) }).catch(()=>{});
-  }, 800);
+  }, 500);
+}
+let putMemoDelTimer = null;
+function schedulePutMemoDel(){
+  if (!MEMODEL_URL) return;
+  clearTimeout(putMemoDelTimer);
+  putMemoDelTimer = setTimeout(() => {
+    fetch(MEMODEL_URL, { method:"PUT", headers:{"Content-Type":"application/json"}, body: JSON.stringify(memoDeleted) }).catch(()=>{});
+  }, 500);
+}
+function postMemo(roomId){
+  const ta = document.querySelector(`[data-memoinput="${roomId}"]`);
+  if (!ta) return;
+  const t = ta.value.trim();
+  if (!t) return;
+  const entry = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 7), t, ts: Date.now() };
+  if (!Array.isArray(memos[roomId])) memos[roomId] = [];
+  memos[roomId].push(entry);
+  saveLocalMemos(); schedulePutMemos();
+  renderList();
+}
+function deleteMemo(entryId){
+  memoDeleted[entryId] = true;
+  saveLocalMemoDel(); schedulePutMemoDel();
+  renderList();
 }
 function syncMemosFromServer(){
   if (!MEMOS_URL) return;
   fetch(MEMOS_URL).then(r => r.json()).then(server => {
-    if (!server || typeof server !== "object") return;
+    const sm = normalizeMemos(server);
     let changed = false;
-    for (const k of Object.keys(server)){
-      if (typeof server[k] === "string" && memos[k] !== server[k]){ memos[k] = server[k]; changed = true; }
+    for (const k of Object.keys(sm)){
+      const have = new Set((memos[k] || []).map(e => e.id));
+      for (const e of sm[k]) if (!have.has(e.id)){ (memos[k] = memos[k] || []).push(e); changed = true; }
     }
     if (changed){
       saveLocalMemos();
       const ae = document.activeElement;
-      if (!(ae && ae.classList && ae.classList.contains("memo"))) renderList();
+      if (!(ae && ae.classList && ae.classList.contains("memoinput"))) renderList();
     }
   }).catch(()=>{});
 }
-document.addEventListener("visibilitychange", () => { if (!document.hidden){ syncFromServer(); syncRejectsFromServer(); syncRatingsFromServer(); syncMemosFromServer(); } });
+function syncMemoDelFromServer(){
+  if (!MEMODEL_URL) return;
+  fetch(MEMODEL_URL).then(r => r.json()).then(server => {
+    if (!server || typeof server !== "object") return;
+    let changed = false;
+    for (const k of Object.keys(server)) if (server[k] && !memoDeleted[k]){ memoDeleted[k] = true; changed = true; }
+    if (changed){ saveLocalMemoDel(); renderList(); }
+  }).catch(()=>{});
+}
+document.addEventListener("visibilitychange", () => { if (!document.hidden){ syncFromServer(); syncRejectsFromServer(); syncRatingsFromServer(); syncMemosFromServer(); syncMemoDelFromServer(); } });
 
 /* ===== フィルター ===== */
 document.getElementById("statusChips").addEventListener("click", e => {
@@ -446,7 +512,7 @@ document.getElementById("rejectChip").addEventListener("click", e => {
 });
 document.getElementById("search").addEventListener("input", e => { filterText = e.target.value.trim(); renderList(); });
 
-renderSummary(); renderChanges(); renderList(); syncFromServer(); syncRejectsFromServer(); syncRatingsFromServer(); syncMemosFromServer();
+renderSummary(); renderChanges(); renderList(); syncFromServer(); syncRejectsFromServer(); syncRatingsFromServer(); syncMemosFromServer(); syncMemoDelFromServer();
 </script>
 </body>
 </html>
