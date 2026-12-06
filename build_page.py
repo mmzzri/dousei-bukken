@@ -70,6 +70,9 @@ TEMPLATE = r"""<!DOCTYPE html>
   .room.rejected{opacity:.55}
   .b-reject{background:#FDECEA;color:var(--danger)}
   .ratebtns{display:flex;gap:6px;margin-top:8px}
+  .raterow{display:flex;align-items:center;gap:8px;margin-top:8px}
+  .raterow .ratebtns{flex:1;margin-top:0}
+  .ratename{flex:none;font-size:12.5px;font-weight:700;color:var(--sub);min-width:40px}
   .ratebtn{flex:1;border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 4px;font-size:13px;font-weight:600;color:var(--sub);cursor:pointer}
   .ratebtn.on-great{background:#FFF3D6;border-color:var(--star);color:#8A6408}
   .ratebtn.on-ok{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
@@ -98,7 +101,7 @@ TEMPLATE = r"""<!DOCTYPE html>
   <header>
     <h1>同棲物件の候補リスト</h1>
     <div class="meta" id="summary"></div>
-    <div class="hint">各物件に「めちゃ良い／アリ／ナシ」の評価を付けられます。メモは1つの物件に何個でも書けて、「投稿」ボタンで追加されます。評価もメモも二人の画面で共有されます。「ナシ」を付けた物件は一覧から隠れます（「なしも表示」を押すと戻せます）。</div>
+    <div class="hint">評価は駿太・万柚子それぞれ付けられます。メモは1つの物件に何個でも書けて、「投稿」ボタンで追加されます。どちらも二人の画面で共有されます。両方「ナシ」になった物件だけ一覧から隠れます（「なしも表示」を押すと戻せます）。</div>
   </header>
 
   <section class="changes" id="changes"></section>
@@ -111,7 +114,7 @@ TEMPLATE = r"""<!DOCTYPE html>
       <button class="chip" data-status="全条件クリア">全条件クリア</button>
       <button class="chip" data-status="要問合せ">要問合せ</button>
       <button class="chip" data-status="予備">予備</button>
-      <button class="chip star" id="starChip">★のみ</button>
+      <button class="chip star" id="starChip">めちゃ良いのみ</button>
       <button class="chip" id="tokyoChip">東京のみ</button>
       <button class="chip" id="rejectChip">なしも表示</button>
     </div>
@@ -135,12 +138,12 @@ const DATA = __DATA_JSON__;
 const DB_URL = "__STAR_DB_URL__";
 const STAR_URL = DB_URL.includes("__STAR") ? null : DB_URL.replace(/\/$/,"") + "/stars.json";
 const REJECT_URL = DB_URL.includes("__STAR") ? null : DB_URL.replace(/\/$/,"") + "/rejects.json";
-const RATINGS_URL = DB_URL.includes("__STAR") ? null : DB_URL.replace(/\/$/,"") + "/ratings.json";
+const RATINGS_URL = DB_URL.includes("__STAR") ? null : DB_URL.replace(/\/$/,"") + "/ratings2.json";
 const MEMOS_URL = DB_URL.includes("__STAR") ? null : DB_URL.replace(/\/$/,"") + "/memos.json";
 const MEMODEL_URL = DB_URL.includes("__STAR") ? null : DB_URL.replace(/\/$/,"") + "/memodel.json";
 const LS_KEY = "dousei-bukken-stars-v1";
 const LS_RKEY = "dousei-bukken-rejects-v1";
-const LS_RTKEY = "dousei-bukken-ratings-v1";
+const LS_RTKEY = "dousei-bukken-ratings2-v1";
 const LS_MKEY = "dousei-bukken-memos-v1";
 const LS_MDKEY = "dousei-bukken-memodel-v1";
 
@@ -148,8 +151,8 @@ let stars = {};
 try { stars = JSON.parse(localStorage.getItem(LS_KEY) || "{}") || {}; } catch(e){ stars = {}; }
 let rejects = {};
 try { rejects = JSON.parse(localStorage.getItem(LS_RKEY) || "{}") || {}; } catch(e){ rejects = {}; }
-let ratings = {};
-try { ratings = JSON.parse(localStorage.getItem(LS_RTKEY) || "{}") || {}; } catch(e){ ratings = {}; }
+let ratings2 = {};
+try { ratings2 = JSON.parse(localStorage.getItem(LS_RTKEY) || "{}") || {}; } catch(e){ ratings2 = {}; }
 function normalizeMemos(obj){
   const out = {};
   if (!obj || typeof obj !== "object") return out;
@@ -172,9 +175,18 @@ function memoDate(ts){
   const d = new Date(ts);
   return (d.getMonth() + 1) + "/" + d.getDate() + " " + String(d.getHours()).padStart(2, "0") + ":" + String(d.getMinutes()).padStart(2, "0");
 }
-/* 旧★・旧✕から評価へ移行（★=めちゃ良い、✕=ナシ） */
-for (const k of Object.keys(stars)) if (!ratings[k]) ratings[k] = "great";
-for (const k of Object.keys(rejects)) ratings[k] = "no";
+function rateLabel(v){ return v === "great" ? "めちゃ良い" : (v === "ok" ? "アリ" : "ナシ"); }
+function rateBadgeCls(v){ return v === "great" ? "b-great" : (v === "ok" ? "b-okrate" : "b-reject"); }
+/* 二人の評価から★（どちらかが「めちゃ良い」）と非表示（両方「ナシ」）を決める */
+function deriveStarReject(){
+  const ns = {}, nr = {};
+  for (const id of Object.keys(ratings2)){
+    const r = ratings2[id] || {};
+    if (r.s === "great" || r.m === "great") ns[id] = true;
+    if (r.s === "no" && r.m === "no") nr[id] = true;
+  }
+  stars = ns; rejects = nr;
+}
 function escHtml(s){ return (s || "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
 
 const yen = n => (Math.round(n*10000)).toLocaleString("ja-JP");
@@ -293,7 +305,7 @@ function renderList(){
     html += `<section class="bldg"><h3>${b.name}</h3><div class="loc">${b.area || ""}${b.station ? " ・ " + b.station : ""}</div>`;
     for (const r of rs){
       const rej = !!rejects[r.id];
-      const rate = ratings[r.id] || "";
+      const r2 = ratings2[r.id] || {};
       html += `<div class="room${rej ? " rejected" : ""}">
         <div class="roomtop">
           <div>
@@ -301,8 +313,8 @@ function renderList(){
             <div class="badges">
               <span class="badge ${statusCls(r.status)}">${r.status}</span>
               ${r.change ? `<span class="badge ${badgeCls(r.change)}">${r.change}</span>` : ""}
-              ${rate === "great" ? `<span class="badge b-great">めちゃ良い</span>` : ""}
-              ${rate === "ok" ? `<span class="badge b-okrate">アリ</span>` : ""}
+              ${r2.s ? `<span class="badge ${rateBadgeCls(r2.s)}">駿太：${rateLabel(r2.s)}</span>` : ""}
+              ${r2.m ? `<span class="badge ${rateBadgeCls(r2.m)}">万柚子：${rateLabel(r2.m)}</span>` : ""}
               ${rej ? `<span class="badge b-reject">なし</span>` : ""}
             </div>
           </div>
@@ -312,11 +324,16 @@ function renderList(){
         ${r.note ? `<div class="note">${r.note}</div>` : ""}
         ${r.url ? `<a class="srclink" href="${r.url}" target="_blank" rel="noopener">掲載ページを見る（${r.source || "リンク"}）</a>` : ""}
         ${r.floorplan ? `<div class="floorplan"><a href="${r.floorplan}" target="_blank" rel="noopener"><img src="${r.floorplan}" alt="間取り図" loading="lazy"></a><div class="fpcap">間取り図（タップで拡大）</div></div>` : ""}
-        <div class="ratebtns">
-          <button class="ratebtn ${rate === "great" ? "on-great" : ""}" data-rate="${r.id}" data-val="great">めちゃ良い</button>
-          <button class="ratebtn ${rate === "ok" ? "on-ok" : ""}" data-rate="${r.id}" data-val="ok">アリ</button>
-          <button class="ratebtn ${rate === "no" ? "on-no" : ""}" data-rate="${r.id}" data-val="no">ナシ</button>
-        </div>
+        <div class="raterow"><span class="ratename">駿太</span><div class="ratebtns">
+          <button class="ratebtn ${r2.s === "great" ? "on-great" : ""}" data-rate="${r.id}" data-person="s" data-val="great">めちゃ良い</button>
+          <button class="ratebtn ${r2.s === "ok" ? "on-ok" : ""}" data-rate="${r.id}" data-person="s" data-val="ok">アリ</button>
+          <button class="ratebtn ${r2.s === "no" ? "on-no" : ""}" data-rate="${r.id}" data-person="s" data-val="no">ナシ</button>
+        </div></div>
+        <div class="raterow"><span class="ratename">万柚子</span><div class="ratebtns">
+          <button class="ratebtn ${r2.m === "great" ? "on-great" : ""}" data-rate="${r.id}" data-person="m" data-val="great">めちゃ良い</button>
+          <button class="ratebtn ${r2.m === "ok" ? "on-ok" : ""}" data-rate="${r.id}" data-person="m" data-val="ok">アリ</button>
+          <button class="ratebtn ${r2.m === "no" ? "on-no" : ""}" data-rate="${r.id}" data-person="m" data-val="no">ナシ</button>
+        </div></div>
         <div class="memolist">${visibleMemos(r.id).map(e => `<div class="memoitem"><span class="memotext">${escHtml(e.t)}</span>${e.ts ? `<span class="memodate">${memoDate(e.ts)}</span>` : ""}<button class="memodel" data-memodel="${e.id}" aria-label="メモを削除">✕</button></div>`).join("")}</div>
         <div class="memopost">
           <textarea class="memoinput" data-memoinput="${r.id}" placeholder="メモを書く" rows="1"></textarea>
@@ -328,7 +345,7 @@ function renderList(){
   }
   main.innerHTML = html;
   document.getElementById("empty").style.display = shown ? "none" : "block";
-  main.querySelectorAll("[data-rate]").forEach(btn => btn.addEventListener("click", () => setRating(btn.dataset.rate, btn.dataset.val)));
+  main.querySelectorAll("[data-rate]").forEach(btn => btn.addEventListener("click", () => setRating(btn.dataset.rate, btn.dataset.person, btn.dataset.val)));
   main.querySelectorAll("[data-memopost]").forEach(btn => btn.addEventListener("click", () => postMemo(btn.dataset.memopost)));
   main.querySelectorAll("[data-memodel]").forEach(btn => btn.addEventListener("click", () => deleteMemo(btn.dataset.memodel)));
   renderRanking();
@@ -388,14 +405,14 @@ function toggleReject(id){
   saveLocalRejects(); renderList(); schedulePutRejects();
 }
 
-/* ===== 評価（めちゃ良い／アリ／ナシ）の共有 ===== */
-function saveLocalRatings(){ try { localStorage.setItem(LS_RTKEY, JSON.stringify(ratings)); } catch(e){} }
+/* ===== 評価（めちゃ良い／アリ／ナシ）の共有：駿太=s、万柚子=m ===== */
+function saveLocalRatings(){ try { localStorage.setItem(LS_RTKEY, JSON.stringify(ratings2)); } catch(e){} }
 let putRatingsTimer = null;
 function schedulePutRatings(){
   if (!RATINGS_URL) return;
   clearTimeout(putRatingsTimer);
   putRatingsTimer = setTimeout(() => {
-    fetch(RATINGS_URL, { method:"PUT", headers:{"Content-Type":"application/json"}, body: JSON.stringify(ratings) }).catch(()=>{});
+    fetch(RATINGS_URL, { method:"PUT", headers:{"Content-Type":"application/json"}, body: JSON.stringify(ratings2) }).catch(()=>{});
   }, 500);
 }
 function syncRatingsFromServer(){
@@ -404,23 +421,26 @@ function syncRatingsFromServer(){
     if (!server || typeof server !== "object") return;
     let changed = false;
     for (const k of Object.keys(server)){
-      const v = server[k];
-      if ((v === "great" || v === "ok" || v === "no") && ratings[k] !== v){ ratings[k] = v; changed = true; }
+      const sv = server[k];
+      if (!sv || typeof sv !== "object") continue;
+      const cur = ratings2[k] || {};
+      for (const p of ["s", "m"]){
+        const v = sv[p];
+        if ((v === "great" || v === "ok" || v === "no") && cur[p] !== v){ cur[p] = v; changed = true; }
+      }
+      if (cur.s || cur.m) ratings2[k] = cur;
     }
     if (changed){
-      for (const k of Object.keys(ratings)){
-        if (ratings[k] === "great") stars[k] = true; else delete stars[k];
-        if (ratings[k] === "no") rejects[k] = true; else delete rejects[k];
-      }
+      deriveStarReject();
       saveLocal(); saveLocalRejects(); saveLocalRatings(); renderList();
     }
   }).catch(()=>{});
 }
-function setRating(id, val){
-  if (ratings[id] === val) delete ratings[id]; else ratings[id] = val;
-  const v = ratings[id];
-  if (v === "great") stars[id] = true; else delete stars[id];
-  if (v === "no") rejects[id] = true; else delete rejects[id];
+function setRating(id, person, val){
+  const cur = ratings2[id] || {};
+  if (cur[person] === val) delete cur[person]; else cur[person] = val;
+  if (cur.s || cur.m) ratings2[id] = cur; else delete ratings2[id];
+  deriveStarReject();
   saveLocal(); saveLocalRejects(); saveLocalRatings();
   schedulePut(); schedulePutRejects(); schedulePutRatings();
   renderList();
