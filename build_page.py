@@ -69,6 +69,14 @@ TEMPLATE = r"""<!DOCTYPE html>
   .rejectbtn.on{color:var(--danger);border-color:var(--danger);background:#FDECEA}
   .room.rejected{opacity:.55}
   .b-reject{background:#FDECEA;color:var(--danger)}
+  .ratebtns{display:flex;gap:6px;margin-top:8px}
+  .ratebtn{flex:1;border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 4px;font-size:13px;font-weight:600;color:var(--sub);cursor:pointer}
+  .ratebtn.on-great{background:#FFF3D6;border-color:var(--star);color:#8A6408}
+  .ratebtn.on-ok{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
+  .ratebtn.on-no{background:#FDECEA;border-color:var(--danger);color:var(--danger)}
+  .b-great{background:#FFF3D6;color:#8A6408}
+  .b-okrate{background:var(--okbg);color:var(--ok)}
+  .memo{width:100%;margin-top:8px;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:13px;font-family:inherit;line-height:1.6;background:#FFFDF8;resize:vertical;min-height:38px;color:var(--ink)}
   .srclink{display:inline-block;margin-top:4px;font-size:12.5px;color:var(--room);text-decoration:none;border:1px solid var(--roombg);padding:4px 10px;border-radius:8px;background:#F5F8FF}
   .floorplan{margin-top:8px}
   .floorplan img{display:block;width:100%;max-width:340px;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
@@ -82,7 +90,7 @@ TEMPLATE = r"""<!DOCTYPE html>
   <header>
     <h1>同棲物件の候補リスト</h1>
     <div class="meta" id="summary"></div>
-    <div class="hint">★を付けると、二人の画面で共有されます。✕は「なし」の印で、付けた物件は一覧から隠れます（これも共有されます）。「なしも表示」を押すと戻せます。</div>
+    <div class="hint">各物件に「めちゃ良い／アリ／ナシ」の評価とメモを付けられます。どちらも二人の画面で共有されます。「ナシ」を付けた物件は一覧から隠れます（「なしも表示」を押すと戻せます）。</div>
   </header>
 
   <section class="changes" id="changes"></section>
@@ -111,7 +119,7 @@ TEMPLATE = r"""<!DOCTYPE html>
   <main id="list"></main>
   <div class="empty" id="empty" style="display:none">条件に合う物件がありません</div>
 
-  <footer>条件：蒲田まで電車で1時間以内／家賃＋管理費は14万円が目標（15万円まで）／2DK以上／独立洗面台・ウォシュレット（後付け可も含む）・ガス2口以上（ガス栓のみも可）／普通借家<br>掲載期限は募集サイト側の表示に基づきます。最新の募集状況は各リンク先でご確認ください。</footer>
+  <footer>条件：蒲田まで電車で1時間以内（良い物件は1時間15分まで）／家賃＋管理費は14万円が目標（良い物件は16万円まで）／2DK以上／独立洗面台・ウォシュレット（後付け可も含む）・ガス2口以上（ガス栓のみも可）／普通借家<br>掲載期限は募集サイト側の表示に基づきます。最新の募集状況は各リンク先でご確認ください。</footer>
 </div>
 
 <script>
@@ -119,13 +127,25 @@ const DATA = __DATA_JSON__;
 const DB_URL = "__STAR_DB_URL__";
 const STAR_URL = DB_URL.includes("__STAR") ? null : DB_URL.replace(/\/$/,"") + "/stars.json";
 const REJECT_URL = DB_URL.includes("__STAR") ? null : DB_URL.replace(/\/$/,"") + "/rejects.json";
+const RATINGS_URL = DB_URL.includes("__STAR") ? null : DB_URL.replace(/\/$/,"") + "/ratings.json";
+const MEMOS_URL = DB_URL.includes("__STAR") ? null : DB_URL.replace(/\/$/,"") + "/memos.json";
 const LS_KEY = "dousei-bukken-stars-v1";
 const LS_RKEY = "dousei-bukken-rejects-v1";
+const LS_RTKEY = "dousei-bukken-ratings-v1";
+const LS_MKEY = "dousei-bukken-memos-v1";
 
 let stars = {};
 try { stars = JSON.parse(localStorage.getItem(LS_KEY) || "{}") || {}; } catch(e){ stars = {}; }
 let rejects = {};
 try { rejects = JSON.parse(localStorage.getItem(LS_RKEY) || "{}") || {}; } catch(e){ rejects = {}; }
+let ratings = {};
+try { ratings = JSON.parse(localStorage.getItem(LS_RTKEY) || "{}") || {}; } catch(e){ ratings = {}; }
+let memos = {};
+try { memos = JSON.parse(localStorage.getItem(LS_MKEY) || "{}") || {}; } catch(e){ memos = {}; }
+/* 旧★・旧✕から評価へ移行（★=めちゃ良い、✕=ナシ） */
+for (const k of Object.keys(stars)) if (!ratings[k]) ratings[k] = "great";
+for (const k of Object.keys(rejects)) ratings[k] = "no";
+function escHtml(s){ return (s || "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
 
 const yen = n => (Math.round(n*10000)).toLocaleString("ja-JP");
 function fmtMan(n){ return (Math.round(n*100)/100).toString(); }
@@ -242,8 +262,8 @@ function renderList(){
     shown += rs.length;
     html += `<section class="bldg"><h3>${b.name}</h3><div class="loc">${b.area || ""}${b.station ? " ・ " + b.station : ""}</div>`;
     for (const r of rs){
-      const on = !!stars[r.id];
       const rej = !!rejects[r.id];
+      const rate = ratings[r.id] || "";
       html += `<div class="room${rej ? " rejected" : ""}">
         <div class="roomtop">
           <div>
@@ -251,12 +271,10 @@ function renderList(){
             <div class="badges">
               <span class="badge ${statusCls(r.status)}">${r.status}</span>
               ${r.change ? `<span class="badge ${badgeCls(r.change)}">${r.change}</span>` : ""}
+              ${rate === "great" ? `<span class="badge b-great">めちゃ良い</span>` : ""}
+              ${rate === "ok" ? `<span class="badge b-okrate">アリ</span>` : ""}
               ${rej ? `<span class="badge b-reject">なし</span>` : ""}
             </div>
-          </div>
-          <div class="roombtns">
-            <button class="rejectbtn ${rej ? "on" : ""}" data-reject="${r.id}" aria-label="なし">✕</button>
-            <button class="starbtn ${on ? "on" : ""}" data-star="${r.id}" aria-label="お気に入り">${on ? "★" : "☆"}</button>
           </div>
         </div>
         <div>${priceHTML(r)}</div>
@@ -264,14 +282,24 @@ function renderList(){
         ${r.note ? `<div class="note">${r.note}</div>` : ""}
         ${r.url ? `<a class="srclink" href="${r.url}" target="_blank" rel="noopener">掲載ページを見る（${r.source || "リンク"}）</a>` : ""}
         ${r.floorplan ? `<div class="floorplan"><a href="${r.floorplan}" target="_blank" rel="noopener"><img src="${r.floorplan}" alt="間取り図" loading="lazy"></a><div class="fpcap">間取り図（タップで拡大）</div></div>` : ""}
+        <div class="ratebtns">
+          <button class="ratebtn ${rate === "great" ? "on-great" : ""}" data-rate="${r.id}" data-val="great">めちゃ良い</button>
+          <button class="ratebtn ${rate === "ok" ? "on-ok" : ""}" data-rate="${r.id}" data-val="ok">アリ</button>
+          <button class="ratebtn ${rate === "no" ? "on-no" : ""}" data-rate="${r.id}" data-val="no">ナシ</button>
+        </div>
+        <textarea class="memo" data-memo="${r.id}" placeholder="メモを書く（二人で共有されます）">${escHtml(memos[r.id] || "")}</textarea>
       </div>`;
     }
     html += `</section>`;
   }
   main.innerHTML = html;
   document.getElementById("empty").style.display = shown ? "none" : "block";
-  main.querySelectorAll("[data-star]").forEach(btn => btn.addEventListener("click", () => toggleStar(btn.dataset.star)));
-  main.querySelectorAll("[data-reject]").forEach(btn => btn.addEventListener("click", () => toggleReject(btn.dataset.reject)));
+  main.querySelectorAll("[data-rate]").forEach(btn => btn.addEventListener("click", () => setRating(btn.dataset.rate, btn.dataset.val)));
+  main.querySelectorAll("[data-memo]").forEach(ta => ta.addEventListener("input", () => {
+    const v = ta.value;
+    if (v) memos[ta.dataset.memo] = v; else delete memos[ta.dataset.memo];
+    saveLocalMemos(); schedulePutMemos();
+  }));
   renderRanking();
 }
 
@@ -328,7 +356,71 @@ function toggleReject(id){
   if (rejects[id]) delete rejects[id]; else rejects[id] = true;
   saveLocalRejects(); renderList(); schedulePutRejects();
 }
-document.addEventListener("visibilitychange", () => { if (!document.hidden){ syncFromServer(); syncRejectsFromServer(); } });
+
+/* ===== 評価（めちゃ良い／アリ／ナシ）の共有 ===== */
+function saveLocalRatings(){ try { localStorage.setItem(LS_RTKEY, JSON.stringify(ratings)); } catch(e){} }
+let putRatingsTimer = null;
+function schedulePutRatings(){
+  if (!RATINGS_URL) return;
+  clearTimeout(putRatingsTimer);
+  putRatingsTimer = setTimeout(() => {
+    fetch(RATINGS_URL, { method:"PUT", headers:{"Content-Type":"application/json"}, body: JSON.stringify(ratings) }).catch(()=>{});
+  }, 500);
+}
+function syncRatingsFromServer(){
+  if (!RATINGS_URL) return;
+  fetch(RATINGS_URL).then(r => r.json()).then(server => {
+    if (!server || typeof server !== "object") return;
+    let changed = false;
+    for (const k of Object.keys(server)){
+      const v = server[k];
+      if ((v === "great" || v === "ok" || v === "no") && ratings[k] !== v){ ratings[k] = v; changed = true; }
+    }
+    if (changed){
+      for (const k of Object.keys(ratings)){
+        if (ratings[k] === "great") stars[k] = true; else delete stars[k];
+        if (ratings[k] === "no") rejects[k] = true; else delete rejects[k];
+      }
+      saveLocal(); saveLocalRejects(); saveLocalRatings(); renderList();
+    }
+  }).catch(()=>{});
+}
+function setRating(id, val){
+  if (ratings[id] === val) delete ratings[id]; else ratings[id] = val;
+  const v = ratings[id];
+  if (v === "great") stars[id] = true; else delete stars[id];
+  if (v === "no") rejects[id] = true; else delete rejects[id];
+  saveLocal(); saveLocalRejects(); saveLocalRatings();
+  schedulePut(); schedulePutRejects(); schedulePutRatings();
+  renderList();
+}
+
+/* ===== メモの共有 ===== */
+function saveLocalMemos(){ try { localStorage.setItem(LS_MKEY, JSON.stringify(memos)); } catch(e){} }
+let putMemosTimer = null;
+function schedulePutMemos(){
+  if (!MEMOS_URL) return;
+  clearTimeout(putMemosTimer);
+  putMemosTimer = setTimeout(() => {
+    fetch(MEMOS_URL, { method:"PUT", headers:{"Content-Type":"application/json"}, body: JSON.stringify(memos) }).catch(()=>{});
+  }, 800);
+}
+function syncMemosFromServer(){
+  if (!MEMOS_URL) return;
+  fetch(MEMOS_URL).then(r => r.json()).then(server => {
+    if (!server || typeof server !== "object") return;
+    let changed = false;
+    for (const k of Object.keys(server)){
+      if (typeof server[k] === "string" && memos[k] !== server[k]){ memos[k] = server[k]; changed = true; }
+    }
+    if (changed){
+      saveLocalMemos();
+      const ae = document.activeElement;
+      if (!(ae && ae.classList && ae.classList.contains("memo"))) renderList();
+    }
+  }).catch(()=>{});
+}
+document.addEventListener("visibilitychange", () => { if (!document.hidden){ syncFromServer(); syncRejectsFromServer(); syncRatingsFromServer(); syncMemosFromServer(); } });
 
 /* ===== フィルター ===== */
 document.getElementById("statusChips").addEventListener("click", e => {
@@ -364,7 +456,7 @@ document.getElementById("rejectChip").addEventListener("click", e => {
 });
 document.getElementById("search").addEventListener("input", e => { filterText = e.target.value.trim(); renderList(); });
 
-renderSummary(); renderChanges(); renderList(); syncFromServer(); syncRejectsFromServer();
+renderSummary(); renderChanges(); renderList(); syncFromServer(); syncRejectsFromServer(); syncRatingsFromServer(); syncMemosFromServer();
 </script>
 </body>
 </html>
