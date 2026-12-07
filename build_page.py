@@ -7,6 +7,7 @@ HERE = pathlib.Path(__file__).parent
 data = json.loads((HERE / "data.json").read_text(encoding="utf-8"))
 data_js = json.dumps(data, ensure_ascii=False)
 STAR_DB_URL = "https://dousei-bukken-stars-default-rtdb.asia-southeast1.firebasedatabase.app"
+FIREBASE_API_KEY = "AIzaSyDbiBXOg9uBYjnv2pW5LyimiEBwzTXastA"
 
 TEMPLATE = r"""<!DOCTYPE html>
 <html lang="ja">
@@ -141,6 +142,7 @@ const REJECT_URL = DB_URL.includes("__STAR") ? null : DB_URL.replace(/\/$/,"") +
 const RATINGS_URL = DB_URL.includes("__STAR") ? null : DB_URL.replace(/\/$/,"") + "/ratings2.json";
 const MEMOS_URL = DB_URL.includes("__STAR") ? null : DB_URL.replace(/\/$/,"") + "/memos.json";
 const MEMODEL_URL = DB_URL.includes("__STAR") ? null : DB_URL.replace(/\/$/,"") + "/memodel.json";
+const API_KEY = "__FIREBASE_API_KEY__";
 const LS_KEY = "dousei-bukken-stars-v1";
 const LS_RKEY = "dousei-bukken-rejects-v1";
 const LS_RTKEY = "dousei-bukken-ratings2-v1";
@@ -351,6 +353,47 @@ function renderList(){
   renderRanking();
 }
 
+/* ===== 匿名認証（Firebase Auth REST API）。失敗時は未認証アクセスにフォールバック ===== */
+const LS_ATKEY = "dousei-bukken-auth-v1";
+let authCache = null;
+try { authCache = JSON.parse(localStorage.getItem(LS_ATKEY) || "null"); } catch(e){ authCache = null; }
+let authPromise = null;
+function storeAuth(idToken, refreshToken, expiresIn){
+  authCache = { idToken, refreshToken, exp: Date.now() + (parseInt(expiresIn, 10) || 3600) * 1000 };
+  try { localStorage.setItem(LS_ATKEY, JSON.stringify(authCache)); } catch(e){}
+}
+function signUpAnon(){
+  return fetch("https://identitytoolkit.googleapis.com/v1/accounts:signUp?key=" + API_KEY, { method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({ returnSecureToken: true }) })
+    .then(r => r.ok ? r.json() : Promise.reject(new Error("signup")))
+    .then(d => storeAuth(d.idToken, d.refreshToken, d.expiresIn));
+}
+function getIdToken(force){
+  if (!force && authCache && authCache.idToken && authCache.exp > Date.now() + 60000) return Promise.resolve(authCache.idToken);
+  if (authPromise) return authPromise;
+  let p;
+  if (authCache && authCache.refreshToken){
+    p = fetch("https://securetoken.googleapis.com/v1/token?key=" + API_KEY, { method:"POST", headers:{"Content-Type":"application/x-www-form-urlencoded"}, body: "grant_type=refresh_token&refresh_token=" + encodeURIComponent(authCache.refreshToken) })
+      .then(r => r.ok ? r.json() : Promise.reject(new Error("refresh")))
+      .then(d => storeAuth(d.id_token, d.refresh_token, d.expires_in))
+      .catch(() => signUpAnon());
+  } else {
+    p = signUpAnon();
+  }
+  authPromise = p.then(() => { const t = authCache && authCache.idToken; authPromise = null; return t || null; })
+                 .catch(() => { authPromise = null; return null; });
+  return authPromise;
+}
+async function dbFetch(url, options, retried){
+  const token = await getIdToken(false);
+  const u = token ? url + "?auth=" + encodeURIComponent(token) : url;
+  const res = await fetch(u, options);
+  if ((res.status === 401 || res.status === 403) && token && !retried){
+    await getIdToken(true);
+    return dbFetch(url, options, true);
+  }
+  return res;
+}
+
 /* ===== ★の共有（Firebase Realtime Database の REST API） ===== */
 function saveLocal(){ try { localStorage.setItem(LS_KEY, JSON.stringify(stars)); } catch(e){} }
 let putTimer = null;
@@ -358,7 +401,7 @@ function schedulePut(){
   if (!STAR_URL) return;
   clearTimeout(putTimer);
   putTimer = setTimeout(() => {
-    fetch(STAR_URL, { method:"PUT", headers:{"Content-Type":"application/json"}, body: JSON.stringify(stars) }).catch(()=>{});
+    dbFetch(STAR_URL, { method:"PUT", headers:{"Content-Type":"application/json"}, body: JSON.stringify(stars) }).catch(()=>{});
   }, 500);
 }
 function mergeFromServer(server){
@@ -369,7 +412,7 @@ function mergeFromServer(server){
 }
 function syncFromServer(){
   if (!STAR_URL) return;
-  fetch(STAR_URL).then(r => r.json()).then(server => {
+  dbFetch(STAR_URL).then(r => r.json()).then(server => {
     if (mergeFromServer(server)){ saveLocal(); renderList(); schedulePut(); }
   }).catch(()=>{});
 }
@@ -385,7 +428,7 @@ function schedulePutRejects(){
   if (!REJECT_URL) return;
   clearTimeout(putRejectTimer);
   putRejectTimer = setTimeout(() => {
-    fetch(REJECT_URL, { method:"PUT", headers:{"Content-Type":"application/json"}, body: JSON.stringify(rejects) }).catch(()=>{});
+    dbFetch(REJECT_URL, { method:"PUT", headers:{"Content-Type":"application/json"}, body: JSON.stringify(rejects) }).catch(()=>{});
   }, 500);
 }
 function mergeRejectsFromServer(server){
@@ -396,7 +439,7 @@ function mergeRejectsFromServer(server){
 }
 function syncRejectsFromServer(){
   if (!REJECT_URL) return;
-  fetch(REJECT_URL).then(r => r.json()).then(server => {
+  dbFetch(REJECT_URL).then(r => r.json()).then(server => {
     if (mergeRejectsFromServer(server)){ saveLocalRejects(); renderList(); schedulePutRejects(); }
   }).catch(()=>{});
 }
@@ -412,12 +455,12 @@ function schedulePutRatings(){
   if (!RATINGS_URL) return;
   clearTimeout(putRatingsTimer);
   putRatingsTimer = setTimeout(() => {
-    fetch(RATINGS_URL, { method:"PUT", headers:{"Content-Type":"application/json"}, body: JSON.stringify(ratings2) }).catch(()=>{});
+    dbFetch(RATINGS_URL, { method:"PUT", headers:{"Content-Type":"application/json"}, body: JSON.stringify(ratings2) }).catch(()=>{});
   }, 500);
 }
 function syncRatingsFromServer(){
   if (!RATINGS_URL) return;
-  fetch(RATINGS_URL).then(r => r.json()).then(server => {
+  dbFetch(RATINGS_URL).then(r => r.json()).then(server => {
     if (!server || typeof server !== "object") return;
     let changed = false;
     for (const k of Object.keys(server)){
@@ -454,7 +497,7 @@ function schedulePutMemos(){
   if (!MEMOS_URL) return;
   clearTimeout(putMemosTimer);
   putMemosTimer = setTimeout(() => {
-    fetch(MEMOS_URL, { method:"PUT", headers:{"Content-Type":"application/json"}, body: JSON.stringify(memos) }).catch(()=>{});
+    dbFetch(MEMOS_URL, { method:"PUT", headers:{"Content-Type":"application/json"}, body: JSON.stringify(memos) }).catch(()=>{});
   }, 500);
 }
 let putMemoDelTimer = null;
@@ -462,7 +505,7 @@ function schedulePutMemoDel(){
   if (!MEMODEL_URL) return;
   clearTimeout(putMemoDelTimer);
   putMemoDelTimer = setTimeout(() => {
-    fetch(MEMODEL_URL, { method:"PUT", headers:{"Content-Type":"application/json"}, body: JSON.stringify(memoDeleted) }).catch(()=>{});
+    dbFetch(MEMODEL_URL, { method:"PUT", headers:{"Content-Type":"application/json"}, body: JSON.stringify(memoDeleted) }).catch(()=>{});
   }, 500);
 }
 function postMemo(roomId){
@@ -483,7 +526,7 @@ function deleteMemo(entryId){
 }
 function syncMemosFromServer(){
   if (!MEMOS_URL) return;
-  fetch(MEMOS_URL).then(r => r.json()).then(server => {
+  dbFetch(MEMOS_URL).then(r => r.json()).then(server => {
     const sm = normalizeMemos(server);
     let changed = false;
     for (const k of Object.keys(sm)){
@@ -499,7 +542,7 @@ function syncMemosFromServer(){
 }
 function syncMemoDelFromServer(){
   if (!MEMODEL_URL) return;
-  fetch(MEMODEL_URL).then(r => r.json()).then(server => {
+  dbFetch(MEMODEL_URL).then(r => r.json()).then(server => {
     if (!server || typeof server !== "object") return;
     let changed = false;
     for (const k of Object.keys(server)) if (server[k] && !memoDeleted[k]){ memoDeleted[k] = true; changed = true; }
@@ -548,7 +591,7 @@ renderSummary(); renderChanges(); renderList(); syncFromServer(); syncRejectsFro
 </html>
 """
 
-html = TEMPLATE.replace("__DATA_JSON__", data_js).replace("__STAR_DB_URL__", STAR_DB_URL)
+html = TEMPLATE.replace("__DATA_JSON__", data_js).replace("__STAR_DB_URL__", STAR_DB_URL).replace("__FIREBASE_API_KEY__", FIREBASE_API_KEY)
 out = HERE / "index.html"
 out.write_text(html, encoding="utf-8")
 print("wrote", out, len(html), "bytes")
