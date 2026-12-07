@@ -77,9 +77,11 @@ TEMPLATE = r"""<!DOCTYPE html>
   .ratebtn{flex:1;border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 4px;font-size:13px;font-weight:600;color:var(--sub);cursor:pointer}
   .ratebtn.on-great{background:#FFF3D6;border-color:var(--star);color:#8A6408}
   .ratebtn.on-ok{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
+  .ratebtn.on-notno{background:#EDF1F5;border-color:#9FB3C8;color:#54708A}
   .ratebtn.on-no{background:#FDECEA;border-color:var(--danger);color:var(--danger)}
   .b-great{background:#FFF3D6;color:#8A6408}
   .b-okrate{background:var(--okbg);color:var(--ok)}
+  .b-notno{background:#EDF1F5;color:#54708A}
   .memo{width:100%;margin-top:8px;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:13px;font-family:inherit;line-height:1.6;background:#FFFDF8;resize:vertical;min-height:38px;color:var(--ink)}
   .memolist{margin-top:8px;display:flex;flex-direction:column;gap:6px}
   .memoitem{display:flex;gap:8px;align-items:flex-start;background:#FFFDF8;border:1px solid var(--line);border-radius:10px;padding:7px 10px}
@@ -177,8 +179,8 @@ function memoDate(ts){
   const d = new Date(ts);
   return (d.getMonth() + 1) + "/" + d.getDate() + " " + String(d.getHours()).padStart(2, "0") + ":" + String(d.getMinutes()).padStart(2, "0");
 }
-function rateLabel(v){ return v === "great" ? "めちゃ良い" : (v === "ok" ? "アリ" : "ナシ"); }
-function rateBadgeCls(v){ return v === "great" ? "b-great" : (v === "ok" ? "b-okrate" : "b-reject"); }
+function rateLabel(v){ return v === "great" ? "めちゃ良い" : (v === "ok" ? "アリ" : (v === "notno" ? "ナシではない" : "ナシ")); }
+function rateBadgeCls(v){ return v === "great" ? "b-great" : (v === "ok" ? "b-okrate" : (v === "notno" ? "b-notno" : "b-reject")); }
 /* 二人の評価から★（どちらかが「めちゃ良い」）と非表示（両方「ナシ」）を決める */
 function deriveStarReject(){
   const ns = {}, nr = {};
@@ -329,11 +331,13 @@ function renderList(){
         <div class="raterow"><span class="ratename">駿太</span><div class="ratebtns">
           <button class="ratebtn ${r2.s === "great" ? "on-great" : ""}" data-rate="${r.id}" data-person="s" data-val="great">めちゃ良い</button>
           <button class="ratebtn ${r2.s === "ok" ? "on-ok" : ""}" data-rate="${r.id}" data-person="s" data-val="ok">アリ</button>
+          <button class="ratebtn ${r2.s === "notno" ? "on-notno" : ""}" data-rate="${r.id}" data-person="s" data-val="notno">ナシではない</button>
           <button class="ratebtn ${r2.s === "no" ? "on-no" : ""}" data-rate="${r.id}" data-person="s" data-val="no">ナシ</button>
         </div></div>
         <div class="raterow"><span class="ratename">万柚子</span><div class="ratebtns">
           <button class="ratebtn ${r2.m === "great" ? "on-great" : ""}" data-rate="${r.id}" data-person="m" data-val="great">めちゃ良い</button>
           <button class="ratebtn ${r2.m === "ok" ? "on-ok" : ""}" data-rate="${r.id}" data-person="m" data-val="ok">アリ</button>
+          <button class="ratebtn ${r2.m === "notno" ? "on-notno" : ""}" data-rate="${r.id}" data-person="m" data-val="notno">ナシではない</button>
           <button class="ratebtn ${r2.m === "no" ? "on-no" : ""}" data-rate="${r.id}" data-person="m" data-val="no">ナシ</button>
         </div></div>
         <div class="memolist">${visibleMemos(r.id).map(e => `<div class="memoitem"><span class="memotext">${escHtml(e.t)}</span>${e.ts ? `<span class="memodate">${memoDate(e.ts)}</span>` : ""}<button class="memodel" data-memodel="${e.id}" aria-label="メモを削除">✕</button></div>`).join("")}</div>
@@ -469,7 +473,7 @@ function syncRatingsFromServer(){
       const cur = ratings2[k] || {};
       for (const p of ["s", "m"]){
         const v = sv[p];
-        if ((v === "great" || v === "ok" || v === "no") && cur[p] !== v){ cur[p] = v; changed = true; }
+        if ((v === "great" || v === "ok" || v === "notno" || v === "no") && cur[p] !== v){ cur[p] = v; changed = true; }
       }
       if (cur.s || cur.m) ratings2[k] = cur;
     }
