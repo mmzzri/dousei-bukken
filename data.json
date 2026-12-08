@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "buildings": [
   {
    "name": "クレッセントハイム",
@@ -47,30 +47,6 @@
      "url": "https://www.athome.co.jp/chintai/display/1105566229/",
      "note": "独立洗面台あり、ウォシュレット・ガス／IH・借家種別未確認。外干し可（バルコニーあり）",
      "built": 1976
-    }
-   ]
-  },
-  {
-   "name": "ユキハウス",
-   "area": "大田区東雪谷",
-   "station": "石川台駅徒歩4分",
-   "rooms": [
-    {
-     "id": "yuki-house-301",
-     "room": "301号室",
-     "layout": "2LDK",
-     "size": 49.78,
-     "rent": 13.0,
-     "fee": 0.3,
-     "total": 13.3,
-     "kamata_min": "約15〜20分",
-     "status": "要問合せ",
-     "change": null,
-     "expiry": null,
-     "source": "おせっかい不動産",
-     "url": "https://family.osekkai-rooms.jp/properties/p-97801-bo2iry",
-     "note": "設備・契約形態未確認。築36年・鉄骨造。入居時期は相談。外干し未確認",
-     "built": 1990
     }
    ]
   },
@@ -139,7 +115,7 @@
      "kamata_min": "約30〜35分",
      "status": "要問合せ",
      "change": "情報更新",
-     "expiry": "2026-12-14",
+     "expiry": "2026-12-15",
      "source": "スモッカ",
      "url": "https://smocca.jp/bukken/detail/z_2_e3b1533dc72894720adffe28657edf1b",
      "note": "ガスコンロ対応・温水洗浄便座・洗面所独立・都市ガス・普通借家2年確認済み、コンロ口数未確認。築1984年・木造戸建、即入居可。外干し可（バルコニーあり）",
@@ -214,7 +190,7 @@
      "kamata_min": "約20〜25分",
      "status": "要問合せ",
      "change": "情報更新",
-     "expiry": "2026-12-20",
+     "expiry": "2026-12-21",
      "source": "ハウスコム",
      "url": "https://www.housecom.jp/room_1836693/",
      "note": "ガス2口以上・独立洗面台・都市ガス・契約期間2年確認済み、ウォシュレット・借家種別未確認。外干し可（バルコニーあり）",
@@ -335,7 +311,7 @@
      "kamata_min": "約45〜50分",
      "status": "要問合せ",
      "change": "情報更新",
-     "expiry": "2026-12-21",
+     "expiry": "2026-12-22",
      "source": "AIホームズくん（HOME'S）",
      "url": "https://www.homes.co.jp/chintai/b-1510040000231/",
      "note": "独立洗面台・温水洗浄便座・3口コンロ確認済み、契約期間2年・更新料あり。契約形態未確認。入居2026年12月下旬。外干し可（バルコニーあり）",
@@ -359,7 +335,7 @@
      "total": 12.8,
      "kamata_min": "約40〜45分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": "2026-12-21",
      "source": "AIホームズくん（HOME'S）",
      "url": "https://www.homes.co.jp/chintai/b-1055040009841/",
@@ -458,7 +434,7 @@
      "kamata_min": "約45〜50分",
      "status": "要問合せ",
      "change": "情報更新",
-     "expiry": "2026-12-13",
+     "expiry": "2026-12-14",
      "source": "AIホームズくん（HOME'S）",
      "url": "https://www.homes.co.jp/chintai/b-55010082804/",
      "note": "独立洗面台・温水洗浄便座・2口コンロ確認済み、契約形態未確認。即入居可。外干し可（バルコニーあり）",
@@ -625,8 +601,8 @@
      "total": 9.6,
      "kamata_min": "約55〜60分",
      "status": "要問合せ",
-     "change": null,
-     "expiry": "2026-12-20",
+     "change": "情報更新",
+     "expiry": "2026-12-22",
      "source": "AIホームズくん（HOME’S）",
      "url": "https://www.homes.co.jp/chintai/b-1009110040729/",
      "note": "洗面所独立・温水洗浄便座・コンロ3口・二人入居可確認済み、契約形態の記載なし。プロパンガス。即入居可。外干し未確認",
@@ -829,30 +805,6 @@
    ]
   },
   {
-   "name": "WISTERIA 大森",
-   "area": "大田区大森東4-35-4",
-   "station": "梅屋敷駅徒歩11分",
-   "rooms": [
-    {
-     "id": "wisteria-omori-203",
-     "room": "203号室",
-     "layout": "2DK",
-     "size": 44.73,
-     "rent": 14.6,
-     "fee": 0.4,
-     "total": 15.0,
-     "kamata_min": "約25分",
-     "status": "要問合せ",
-     "change": "新規 12/07",
-     "expiry": null,
-     "source": "goodroom",
-     "url": "https://www.goodrooms.jp/tokyo/detail/001/1001733143/",
-     "note": "独立洗面台・温水洗浄便座・ガスコンロ3口以上・二人入居可は掲載から未確認。普通借家2年確認済み。外干し可（バルコニーあり）",
-     "built": 2020
-    }
-   ]
-  },
-  {
    "name": "登喜和ビルシャトレートキワ",
    "area": "杉並区下井草3-28-13",
    "station": "下井草駅徒歩3分",
@@ -867,7 +819,7 @@
      "total": 12.5,
      "kamata_min": "約65〜75分",
      "status": "要問合せ",
-     "change": "新規 12/07",
+     "change": null,
      "expiry": null,
      "source": "HOME'S",
      "url": "https://www.homes.co.jp/chintai/room/6253725a98ddb7d5e9bdb957fb83834d0480075f/",
@@ -891,7 +843,7 @@
      "total": 14.1,
      "kamata_min": "約65〜75分",
      "status": "要問合せ",
-     "change": "新規 12/07",
+     "change": null,
      "expiry": null,
      "source": "SUUMO",
      "url": "https://suumo.jp/chintai/bc_100540856586/",
@@ -915,7 +867,7 @@
      "total": 11.3,
      "kamata_min": "約30分",
      "status": "要問合せ",
-     "change": "新規 12/07",
+     "change": null,
      "expiry": null,
      "source": "HOME'S",
      "url": "https://www.homes.co.jp/chintai/room/fec9011fc0ca47131584a3debbd8efee01e64049/",
@@ -939,7 +891,7 @@
      "total": 12.2,
      "kamata_min": "約60分",
      "status": "要問合せ",
-     "change": "新規 12/07",
+     "change": null,
      "expiry": null,
      "source": "SUUMO",
      "url": "https://suumo.jp/chintai/bc_100540716423/",
@@ -963,7 +915,7 @@
      "total": 15.4,
      "kamata_min": "約55〜65分",
      "status": "要問合せ",
-     "change": "新規 12/07",
+     "change": null,
      "expiry": null,
      "source": "goodroom",
      "url": "https://www.goodrooms.jp/tokyo/detail/001/1001731442/",
@@ -987,12 +939,137 @@
      "total": 13.0,
      "kamata_min": "約65〜75分",
      "status": "要問合せ",
-     "change": "新規 12/07",
+     "change": null,
      "expiry": null,
      "source": "goodroom",
      "url": "https://www.goodrooms.jp/tokyo/detail/001/1001036546/",
      "note": "ガスコンロ2口・普通借家2年確認済み、独立洗面台・ウォシュレット・二人入居可は掲載から未確認。外干し可（ベランダあり）",
      "built": 1989
+    }
+   ]
+  },
+  {
+   "name": "桜町マンション",
+   "area": "世田谷区弦巻4丁目",
+   "station": "桜新町駅徒歩6分",
+   "rooms": [
+    {
+     "id": "sakuracho-mansion-3f",
+     "room": "3階",
+     "layout": "2DK",
+     "size": 49.77,
+     "rent": 15.3,
+     "fee": 0.0,
+     "total": 15.3,
+     "kamata_min": "約50分",
+     "status": "要問合せ",
+     "change": "新規 12/08",
+     "expiry": null,
+     "source": "SUUMO",
+     "url": "https://suumo.jp/chintai/jnc_000111052723/",
+     "note": "独立洗面台・温水洗浄便座・システムキッチン（ガスコンロ対応）・二人入居可・普通借家2年確認済み。コンロ口数未確認。入居時期は相談。外干し可（バルコニーあり）",
+     "built": 1992,
+     "storage": "クローゼット"
+    }
+   ]
+  },
+  {
+   "name": "パーシモンハイツ",
+   "area": "目黒区東が丘1丁目",
+   "station": "学芸大学駅徒歩12分",
+   "rooms": [
+    {
+     "id": "persimmon-heights-3f",
+     "room": "3階",
+     "layout": "2LDK",
+     "size": 46.72,
+     "rent": 14.9,
+     "fee": 0.8,
+     "total": 15.7,
+     "kamata_min": "約45〜50分",
+     "status": "要問合せ",
+     "change": "新規 12/08",
+     "expiry": null,
+     "source": "SUUMO",
+     "url": "https://suumo.jp/chintai/jnc_000111592014/",
+     "note": "独立洗面台・温水洗浄便座・ガスコンロ対応・二人入居可・普通借家2年確認済み。コンロ口数未確認。入居時期は相談。外干し可（ベランダあり）",
+     "built": 1996,
+     "storage": "クローゼット"
+    }
+   ]
+  },
+  {
+   "name": "JBハウス",
+   "area": "世田谷区羽根木2丁目",
+   "station": "東松原駅徒歩8分",
+   "rooms": [
+    {
+     "id": "jb-house-2f",
+     "room": "2階",
+     "layout": "2DK",
+     "size": 47.0,
+     "rent": 14.7,
+     "fee": 0.3,
+     "total": 15.0,
+     "kamata_min": "約54分",
+     "status": "要問合せ",
+     "change": "新規 12/08",
+     "expiry": null,
+     "source": "HOME'S",
+     "url": "https://www.homes.co.jp/chintai/room/479a09a820be80d35834f47e2d041c9a8edf42a7/",
+     "note": "独立洗面台・温水洗浄便座・ガスコンロ2口設置済み・都市ガス・二人入居可確認済み、契約形態は掲載で未確認。即入居可。外干し可（南面バルコニーあり）",
+     "built": 1991,
+     "storage": "クローゼット・押入"
+    }
+   ]
+  },
+  {
+   "name": "serena東向島",
+   "area": "墨田区東向島5丁目",
+   "station": "東向島駅徒歩7分",
+   "rooms": [
+    {
+     "id": "serena-higashimukojima-301",
+     "room": "301号室",
+     "layout": "2DK",
+     "size": 44.31,
+     "rent": 13.6,
+     "fee": 0.4,
+     "total": 14.0,
+     "kamata_min": "約58分",
+     "status": "要問合せ",
+     "change": "新規 12/08",
+     "expiry": null,
+     "source": "HOME'S",
+     "url": "https://www.homes.co.jp/chintai/room/00b0dfcbfbc284776dc4c52fa4b2adc28d7af766/",
+     "note": "独立洗面台・温水洗浄便座・ガスコンロ3口・システムキッチン・都市ガス確認済み、二人入居可否・契約形態は掲載で未確認。入居2027年1月上旬。外干し可（ベランダあり）。同じ部屋が2LDK表記でも掲載あり",
+     "built": 2020,
+     "storage": "クローゼット・シューズボックス"
+    }
+   ]
+  },
+  {
+   "name": "パークヒル西新井壱番館",
+   "area": "足立区梅島3丁目",
+   "station": "西新井駅徒歩2分",
+   "rooms": [
+    {
+     "id": "parkhill-nishiarai-202",
+     "room": "202号室",
+     "layout": "3DK",
+     "size": 57.81,
+     "rent": 15.0,
+     "fee": 1.0,
+     "total": 16.0,
+     "kamata_min": "約59分",
+     "status": "要問合せ",
+     "change": "新規 12/08",
+     "expiry": null,
+     "source": "HOME'S",
+     "url": "https://www.homes.co.jp/chintai/room/74b3aa5dfa3dc327d656060254c7fd313bce0a32/",
+     "note": "独立洗面台・温水洗浄便座・ガスコンロ2口・都市ガス・二人入居可確認済み、契約形態は掲載で未確認。リフォーム物件。即入居可。外干し可（バルコニーあり）",
+     "built": 1997,
+     "storage": "クローゼット・シューズボックス"
     }
    ]
   }
