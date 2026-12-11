@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "buildings": [
   {
    "name": "クレッセントハイム",
@@ -118,7 +118,7 @@
      "kamata_min": "約30〜35分",
      "status": "要問合せ",
      "change": "情報更新",
-     "expiry": "2026-12-17",
+     "expiry": "2026-12-18",
      "source": "スモッカ",
      "url": "https://smocca.jp/bukken/detail/z_2_e3b1533dc72894720adffe28657edf1b",
      "note": "ガスコンロ対応・温水洗浄便座・洗面所独立・都市ガス・普通借家2年確認済み、コンロ口数未確認。築1984年・木造戸建、即入居可。外干し可（バルコニーあり）",
@@ -149,32 +149,6 @@
      "note": "バス・トイレ別・南向きのみ確認、独立洗面台・ウォシュレット・ガス口数・契約形態未確認。築38年・鉄骨造。外干し未確認",
      "built": 1988,
      "floorplan": "floorplans/estate-haneda-4f.jpg"
-    }
-   ]
-  },
-  {
-   "name": "萩中戸建",
-   "area": "大田区萩中2丁目",
-   "station": "糀谷駅徒歩5分",
-   "rooms": [
-    {
-     "id": "haginaka-kodate-2f",
-     "room": "2階",
-     "layout": "2DK",
-     "size": 42.14,
-     "rent": 9.0,
-     "fee": 0.0,
-     "total": 9.0,
-     "kamata_min": "約20分",
-     "status": "要問合せ",
-     "change": null,
-     "expiry": null,
-     "source": "goo",
-     "url": "https://suumo.jp/chintai/jnc_000111335420/",
-     "note": "洗面所独立・温水洗浄便座・バス・トイレ別・二人入居可確認済み。ガス／コンロ・借家種別未確認。築36年1ヶ月・戸建。同じ建物で10万円の重複掲載あり。外干し未確認",
-     "built": 1990,
-     "storage": "収納スペース",
-     "floorplan": "floorplans/haginaka-kodate-2f.jpg"
     }
    ]
   },
@@ -319,8 +293,8 @@
      "total": 12.5,
      "kamata_min": "約45〜50分",
      "status": "要問合せ",
-     "change": null,
-     "expiry": "2026-12-22",
+     "change": "情報更新",
+     "expiry": "2026-12-25",
      "source": "AIホームズくん（HOME'S）",
      "url": "https://www.homes.co.jp/chintai/b-1510040000231/",
      "note": "独立洗面台・温水洗浄便座・3口コンロ確認済み、契約期間2年・更新料あり。契約形態未確認。入居2026年12月下旬。外干し可（バルコニーあり）",
@@ -422,7 +396,7 @@
      "kamata_min": "約45〜50分",
      "status": "要問合せ",
      "change": "情報更新",
-     "expiry": "2026-12-16",
+     "expiry": "2026-12-17",
      "source": "AIホームズくん（HOME'S）",
      "url": "https://www.homes.co.jp/chintai/b-55010082804/",
      "note": "独立洗面台・温水洗浄便座・2口コンロ確認済み、契約形態未確認。即入居可。外干し可（バルコニーあり）",
@@ -455,25 +429,6 @@
      "built": 1996,
      "storage": "クローゼット・収納スペース",
      "floorplan": "floorplans/cherry-heim-3-2dk.jpg"
-    },
-    {
-     "id": "cherry-heim-3-2ldk-52",
-     "floorplan": "floorplans/cherry-heim-3-2ldk-52.jpg",
-     "room": "2階",
-     "layout": "2LDK",
-     "size": 52.6,
-     "rent": 14.5,
-     "fee": 0.0,
-     "total": 14.5,
-     "kamata_min": "約20〜25分",
-     "status": "要問合せ",
-     "change": null,
-     "expiry": null,
-     "source": "goo",
-     "url": "https://house.goo.ne.jp/sp/chintai/detail/1/030H100538831667/107039021/x1030H100538831667.html",
-     "note": "洗面所独立・都市ガス・二人入居可確認済み、ウォシュレット・コンロ口数・借家種別未確認。入居2027年1月中旬。建物名はgooページに記載なし。住所・築年月・階数がチェリーハイムⅢと一致するため同建物の別部屋と推定（要確認）。外干し可（ベランダあり）",
-     "built": 1996,
-     "storage": "収納2間・クローゼット・押入・シューズボックス"
     }
    ]
   },
@@ -493,7 +448,7 @@
      "kamata_min": "約20分",
      "status": "要問合せ",
      "change": "情報更新",
-     "expiry": "2026-12-17",
+     "expiry": "2026-12-18",
      "source": "HOME’S",
      "url": "https://www.homes.co.jp/chintai/room/20519cd49f873fdcbfe93bb77ddbf43ee9f731d4/",
      "note": "設備・二人入居・借家種別・入居時期未確認。外干し未確認",
@@ -518,7 +473,7 @@
      "kamata_min": "約35〜40分",
      "status": "要問合せ",
      "change": "情報更新",
-     "expiry": "2026-12-17",
+     "expiry": "2026-12-18",
      "source": "HOME’S",
      "url": "https://www.homes.co.jp/chintai/room/e5d5b7d21dfb5aead93fdd9be1ae6f696094337f/",
      "note": "設備・二人入居・借家種別未確認。即入居可。外干し未確認",
@@ -576,32 +531,6 @@
      "built": 1995,
      "storage": "収納スペース・シューズボックス",
      "floorplan": "floorplans/chateau-tezuka-4f-4473.jpg"
-    }
-   ]
-  },
-  {
-   "name": "シャトーサンハイム",
-   "area": "板橋区成増5丁目14-12",
-   "station": "成増駅徒歩13分",
-   "rooms": [
-    {
-     "id": "chateau-sunheim-411",
-     "room": "411号室",
-     "layout": "3DK",
-     "size": 49.59,
-     "rent": 8.9,
-     "fee": 0.7,
-     "total": 9.6,
-     "kamata_min": "約55〜60分",
-     "status": "要問合せ",
-     "change": null,
-     "expiry": "2026-12-22",
-     "source": "AIホームズくん（HOME’S）",
-     "url": "https://www.homes.co.jp/chintai/b-1009110040729/",
-     "note": "洗面所独立・温水洗浄便座・コンロ3口・二人入居可確認済み、契約形態の記載なし。プロパンガス。即入居可。外干し未確認",
-     "built": 1989,
-     "storage": "シューズボックス",
-     "floorplan": "floorplans/chateau-sunheim-411.jpg"
     }
    ]
   },
@@ -721,7 +650,7 @@
      "kamata_min": "約55〜65分",
      "status": "要問合せ",
      "change": "情報更新",
-     "expiry": "2026-12-24",
+     "expiry": "2026-12-25",
      "source": "HOME'S",
      "url": "https://www.homes.co.jp/chintai/room/a8c2dd899da24844ac20e28d971347b4c00315aa/",
      "note": "独立洗面台・ガスコンロ2口・都市ガス・二人入居可・契約期間2年確認済み、温水洗浄便座の記載なし（後付け可否未確認）・契約形態未確認。即入居可。外干し可（バルコニーあり）",
@@ -971,7 +900,7 @@
      "total": 15.3,
      "kamata_min": "約50分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": null,
      "source": "SUUMO",
      "url": "https://suumo.jp/chintai/jnc_000111052723/",
@@ -1049,8 +978,8 @@
      "total": 14.0,
      "kamata_min": "約58分",
      "status": "要問合せ",
-     "change": null,
-     "expiry": "2026-12-15",
+     "change": "情報更新",
+     "expiry": "2026-12-18",
      "source": "HOME'S",
      "url": "https://www.homes.co.jp/chintai/room/00b0dfcbfbc284776dc4c52fa4b2adc28d7af766/",
      "note": "独立洗面台・温水洗浄便座・ガスコンロ3口・システムキッチン・都市ガス確認済み、二人入居可否・契約形態は掲載で未確認。入居2027年1月上旬。外干し可（ベランダあり）。同じ部屋が2LDK表記でも掲載あり",
@@ -1076,7 +1005,7 @@
      "kamata_min": "約59分",
      "status": "要問合せ",
      "change": "情報更新",
-     "expiry": "2026-12-17",
+     "expiry": "2026-12-18",
      "source": "HOME'S",
      "url": "https://www.homes.co.jp/chintai/room/74b3aa5dfa3dc327d656060254c7fd313bce0a32/",
      "note": "独立洗面台・温水洗浄便座・ガスコンロ2口・都市ガス・二人入居可確認済み、契約形態は掲載で未確認。リフォーム物件。即入居可。外干し可（バルコニーあり）",
@@ -1283,7 +1212,7 @@
      "total": 13.5,
      "kamata_min": "約55〜60分",
      "status": "要問合せ",
-     "change": "新規 12/10",
+     "change": null,
      "expiry": "2026-12-17",
      "source": "HOME'S",
      "url": "https://www.homes.co.jp/chintai/room/1773f41f20a0b611d490172a4bfcc9323f9eeb41/",
@@ -1308,8 +1237,8 @@
      "total": 11.0,
      "kamata_min": "約65〜75分",
      "status": "要問合せ",
-     "change": "新規 12/10",
-     "expiry": "2026-12-17",
+     "change": "情報更新",
+     "expiry": "2026-12-18",
      "source": "HOME'S",
      "url": "https://www.homes.co.jp/chintai/room/173d8b8604b57508c164249926b304f3e4fc7215/",
      "note": "独立洗面台・ガスコンロ2口・都市ガス・二人入居可確認済み。入居2027年2月上旬。ウォシュレット・契約形態未確認。外干し可（南面バルコニーあり）",
@@ -1334,12 +1263,62 @@
      "total": 12.5,
      "kamata_min": "約65〜75分",
      "status": "要問合せ",
-     "change": "新規 12/10",
+     "change": null,
      "expiry": "2026-12-17",
      "source": "HOME'S",
      "url": "https://www.homes.co.jp/chintai/room/d47b153b40fb7751c146f26f1739ed5ed2ffbd78/",
      "note": "独立洗面台・温水洗浄便座・二人入居可・即入居可確認済み。プロパンガスでコンロ・ガス栓は未確認、契約形態未確認。外干し可（バルコニーあり）",
      "built": 1991
+    }
+   ]
+  },
+  {
+   "name": "向島ロイヤルハイツ",
+   "area": "墨田区向島5-32-1",
+   "station": "曳舟駅徒歩10分",
+   "rooms": [
+    {
+     "id": "mukojima-royal-heights-202",
+     "room": "202号室",
+     "layout": "2DK",
+     "size": 40.0,
+     "rent": 12.0,
+     "fee": 0.0,
+     "total": 12.0,
+     "kamata_min": "約55〜60分",
+     "status": "要問合せ",
+     "change": "新規 12/11",
+     "expiry": null,
+     "source": "HOME'S",
+     "url": "https://www.homes.co.jp/chintai/room/720adaaa33f6a1e2d9f0010fc9848e9cc9eccbb8/",
+     "note": "独立洗面台確認済み、ウォシュレット・ガス口数・契約形態未確認。即入居可・二人入居可。外干し可（バルコニーあり）",
+     "built": 1989,
+     "floorplan": "floorplans/mukojima-royal-heights-202.jpg"
+    }
+   ]
+  },
+  {
+   "name": "パレシャルマン",
+   "area": "足立区東和1丁目",
+   "station": "綾瀬駅徒歩10分",
+   "rooms": [
+    {
+     "id": "pale-charment-7f",
+     "room": "7階",
+     "layout": "2LDK",
+     "size": 56.0,
+     "rent": 12.5,
+     "fee": 1.0,
+     "total": 13.5,
+     "kamata_min": "約60〜65分",
+     "status": "要問合せ",
+     "change": "新規 12/11",
+     "expiry": null,
+     "source": "HOME'S",
+     "url": "https://www.homes.co.jp/chintai/room/085159430342becad688cd3a88b3218e0a2a87bf/",
+     "note": "独立洗面台・ガスコンロ2口・都市ガス・二人入居可確認済み。ウォシュレット・契約形態未確認。入居2027年1月中旬。外干し可（バルコニーあり）",
+     "built": 1995,
+     "floorplan": "floorplans/pale-charment-7f.jpg"
     }
    ]
   }
