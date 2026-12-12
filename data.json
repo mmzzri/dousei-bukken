@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "buildings": [
   {
    "name": "クレッセントハイム",
@@ -117,38 +117,13 @@
      "total": 14.0,
      "kamata_min": "約30〜35分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": "2026-12-18",
      "source": "スモッカ",
      "url": "https://smocca.jp/bukken/detail/z_2_e3b1533dc72894720adffe28657edf1b",
      "note": "ガスコンロ対応・温水洗浄便座・洗面所独立・都市ガス・普通借家2年確認済み、コンロ口数未確認。築1984年・木造戸建、即入居可。外干し可（バルコニーあり）",
      "built": 1984,
      "storage": "押入・床下収納・シューズボックス"
-    }
-   ]
-  },
-  {
-   "name": "エステートハネダ",
-   "area": "大田区羽田4丁目",
-   "station": "穴守稲荷駅徒歩4分",
-   "rooms": [
-    {
-     "id": "estate-haneda-4f",
-     "room": "4階",
-     "layout": "2DK",
-     "size": 51.03,
-     "rent": 11.0,
-     "fee": 0.5,
-     "total": 11.5,
-     "kamata_min": "約15〜20分",
-     "status": "要問合せ",
-     "change": null,
-     "expiry": null,
-     "source": "ニフティ",
-     "url": "https://www.athome.co.jp/chintai/display/1151250929",
-     "note": "バス・トイレ別・南向きのみ確認、独立洗面台・ウォシュレット・ガス口数・契約形態未確認。築38年・鉄骨造。外干し未確認",
-     "built": 1988,
-     "floorplan": "floorplans/estate-haneda-4f.jpg"
     }
    ]
   },
@@ -193,10 +168,10 @@
      "total": 13.8,
      "kamata_min": "約25〜30分",
      "status": "要問合せ",
-     "change": null,
+     "change": "情報更新",
      "expiry": null,
      "source": "いい部屋ネット",
-     "url": "https://www.eheya.net/detail/300001223308411000001/",
+     "url": "https://www.eheya.net/detail/300001013284219000001/",
      "note": "独立洗面台・ガスコンロ付・都市ガス・普通賃貸借契約24ヶ月確認済み、ウォシュレット・コンロ口数未確認。敷金・礼金ゼロ。情報更新日2026/12/03。外干し可（バルコニーあり）",
      "built": 1988,
      "floorplan": "floorplans/granpa-ikegami-3f.jpg"
@@ -293,7 +268,7 @@
      "total": 12.5,
      "kamata_min": "約45〜50分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": "2026-12-25",
      "source": "AIホームズくん（HOME'S）",
      "url": "https://www.homes.co.jp/chintai/b-1510040000231/",
@@ -301,32 +276,6 @@
      "built": 1985,
      "storage": "クローゼット・シューズボックス",
      "floorplan": "floorplans/toyotama-heights-103.jpg"
-    }
-   ]
-  },
-  {
-   "name": "グリーンハイツＫ",
-   "area": "新宿区上落合2丁目",
-   "station": "落合駅徒歩2分",
-   "rooms": [
-    {
-     "id": "green-heights-k-105",
-     "room": "105号室",
-     "layout": "2DK",
-     "size": 42.0,
-     "rent": 11.9,
-     "fee": 0.9,
-     "total": 12.8,
-     "kamata_min": "約40〜45分",
-     "status": "要問合せ",
-     "change": null,
-     "expiry": "2026-12-21",
-     "source": "AIホームズくん（HOME'S）",
-     "url": "https://www.homes.co.jp/chintai/b-1055040009841/",
-     "note": "独立洗面台・温水洗浄便座・2口コンロ確認済み、契約期間2年・更新料あり。契約形態未確認。即入居可。外干し可（バルコニーあり）",
-     "built": 1986,
-     "storage": "シューズボックス・各部屋収納",
-     "floorplan": "floorplans/green-heights-k-105.jpg"
     }
    ]
   },
@@ -395,7 +344,7 @@
      "total": 14.0,
      "kamata_min": "約45〜50分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": "2026-12-17",
      "source": "AIホームズくん（HOME'S）",
      "url": "https://www.homes.co.jp/chintai/b-55010082804/",
@@ -447,7 +396,7 @@
      "total": 15.0,
      "kamata_min": "約20分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": "2026-12-18",
      "source": "HOME’S",
      "url": "https://www.homes.co.jp/chintai/room/20519cd49f873fdcbfe93bb77ddbf43ee9f731d4/",
@@ -472,7 +421,7 @@
      "total": 11.5,
      "kamata_min": "約35〜40分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": "2026-12-18",
      "source": "HOME’S",
      "url": "https://www.homes.co.jp/chintai/room/e5d5b7d21dfb5aead93fdd9be1ae6f696094337f/",
@@ -649,7 +598,7 @@
      "total": 12.3,
      "kamata_min": "約55〜65分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": "2026-12-25",
      "source": "HOME'S",
      "url": "https://www.homes.co.jp/chintai/room/a8c2dd899da24844ac20e28d971347b4c00315aa/",
@@ -943,8 +892,8 @@
    "station": "東松原駅徒歩8分",
    "rooms": [
     {
-     "id": "jb-house-2f",
-     "room": "2階",
+     "id": "jb-house-201",
+     "room": "201号室",
      "layout": "2DK",
      "size": 47.0,
      "rent": 14.7,
@@ -952,14 +901,14 @@
      "total": 15.0,
      "kamata_min": "約54分",
      "status": "要問合せ",
-     "change": null,
-     "expiry": "2026-12-22",
+     "change": "別部屋追加",
+     "expiry": "2026-12-18",
      "source": "HOME'S",
-     "url": "https://www.homes.co.jp/chintai/room/479a09a820be80d35834f47e2d041c9a8edf42a7/",
-     "note": "独立洗面台・温水洗浄便座・ガスコンロ2口設置済み・都市ガス・二人入居可確認済み、契約形態は掲載で未確認。即入居可。外干し可（南面バルコニーあり）",
+     "url": "https://www.homes.co.jp/chintai/room/8c5d22853a04e1125658dff435358612a39a90ed/",
+     "note": "独立洗面台・温水洗浄便座確認済み、ガス口数は明記なし（キッチン写真に2口コンロ設置OKの記載）。契約形態未確認。入居時期は相談。外干し可（南面バルコニーあり）",
      "built": 1991,
      "storage": "クローゼット・押入",
-     "floorplan": "floorplans/jb-house-2f.jpg"
+     "floorplan": "floorplans/jb-house-201.jpg"
     }
    ]
   },
@@ -978,7 +927,7 @@
      "total": 14.0,
      "kamata_min": "約58分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": "2026-12-18",
      "source": "HOME'S",
      "url": "https://www.homes.co.jp/chintai/room/00b0dfcbfbc284776dc4c52fa4b2adc28d7af766/",
@@ -1004,7 +953,7 @@
      "total": 16.0,
      "kamata_min": "約59分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": "2026-12-18",
      "source": "HOME'S",
      "url": "https://www.homes.co.jp/chintai/room/74b3aa5dfa3dc327d656060254c7fd313bce0a32/",
@@ -1237,7 +1186,7 @@
      "total": 11.0,
      "kamata_min": "約65〜75分",
      "status": "要問合せ",
-     "change": "情報更新",
+     "change": null,
      "expiry": "2026-12-18",
      "source": "HOME'S",
      "url": "https://www.homes.co.jp/chintai/room/173d8b8604b57508c164249926b304f3e4fc7215/",
@@ -1287,7 +1236,7 @@
      "total": 12.0,
      "kamata_min": "約55〜60分",
      "status": "要問合せ",
-     "change": "新規 12/11",
+     "change": null,
      "expiry": null,
      "source": "HOME'S",
      "url": "https://www.homes.co.jp/chintai/room/720adaaa33f6a1e2d9f0010fc9848e9cc9eccbb8/",
@@ -1312,13 +1261,65 @@
      "total": 13.5,
      "kamata_min": "約60〜65分",
      "status": "要問合せ",
-     "change": "新規 12/11",
+     "change": null,
      "expiry": null,
      "source": "HOME'S",
      "url": "https://www.homes.co.jp/chintai/room/085159430342becad688cd3a88b3218e0a2a87bf/",
      "note": "独立洗面台・ガスコンロ2口・都市ガス・二人入居可確認済み。ウォシュレット・契約形態未確認。入居2027年1月中旬。外干し可（バルコニーあり）",
      "built": 1995,
      "floorplan": "floorplans/pale-charment-7f.jpg"
+    }
+   ]
+  },
+  {
+   "name": "コンフォール山嘉",
+   "area": "練馬区北町3丁目",
+   "station": "東武練馬駅徒歩10分",
+   "rooms": [
+    {
+     "id": "comfor-yamaga-2dk",
+     "room": "",
+     "layout": "2DK",
+     "size": 49.92,
+     "rent": 12.0,
+     "fee": 0.5,
+     "total": 12.5,
+     "kamata_min": "約65分",
+     "status": "要問合せ",
+     "change": "新規 12/12",
+     "expiry": null,
+     "source": "SUUMO",
+     "url": "https://suumo.jp/chintai/bc_100541313904/",
+     "note": "独立洗面台・温水洗浄便座・普通借家2年確認済み、ガスコンロ口数未確認。即入居可。外干し可（バルコニーあり）",
+     "built": 2003,
+     "storage": "クローゼット・シューズボックス",
+     "floorplan": "floorplans/comfor-yamaga-2dk.jpg"
+    }
+   ]
+  },
+  {
+   "name": "ブランドール池上",
+   "area": "大田区池上5丁目",
+   "station": "池上駅徒歩7分",
+   "rooms": [
+    {
+     "id": "brandor-ikegami-202",
+     "room": "202号室",
+     "layout": "2DK",
+     "size": 45.29,
+     "rent": 12.5,
+     "fee": 0.4,
+     "total": 12.9,
+     "kamata_min": "約20分",
+     "status": "要問合せ",
+     "change": "新規 12/12",
+     "expiry": null,
+     "source": "HOME'S",
+     "url": "https://www.homes.co.jp/chintai/room/a53c0e631b2533859f91958ca5b4f83180cb8f6f/",
+     "note": "独立洗面台・普通借家確認済み、ウォシュレット・ガス口数未確認。入居時期は居住中のため相談。外干し可（バルコニーあり）",
+     "built": 1999,
+     "storage": "各居室収納・シューズボックス",
+     "floorplan": "floorplans/brandor-ikegami-202.jpg"
     }
    ]
   }
